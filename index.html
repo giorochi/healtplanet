@@ -4,107 +4,192 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f4f7f1">
-  <meta name="description" content="HEALTH PLANET: un progetto didattico per esplorare il rapporto tra salute, ambiente e società.">
-  <title>HEALTH PLANET — Educazione alla salute</title>
+  <meta name="description" content="EARTH: ONE PLANET, ONE RESPONSIBILITY — Salute, ambiente e tecnologia: un mondo di connessioni.">
+  <title>EARTH: ONE PLANET, ONE RESPONSIBILITY — HEALTH PLANET</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="https://cesium.com/downloads/cesiumjs/releases/1.127/Build/Cesium/Widgets/widgets.css">
   <link rel="stylesheet" href="./css/style.css">
-  <link rel="stylesheet" href="./css/health-education.css">
   <script src="https://cesium.com/downloads/cesiumjs/releases/1.127/Build/Cesium/Cesium.js"></script>
 </head>
+
 <body>
-<div class="page-shell">
-  <header class="topbar">
-    <a class="brand" href="./index.html">
-      <span class="brand-symbol"><span></span><span></span><span></span></span>
-      <span class="brand-name">HEALTH <span>PLANET</span></span>
-    </a>
-    <nav class="main-navigation">
-      <a href="#exploration" class="nav-link active">Esplora</a>
-      <button class="nav-link" id="routesButton">Percorsi</button>
-      <button class="nav-link" id="aboutButton">Il progetto</button>
-    </nav>
-    <div class="topbar-status"><span class="status-indicator"></span> PROGETTO DIDATTICO</div>
-  </header>
+  <div class="page-shell">
 
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-line"></span> EDUCAZIONE ALLA SALUTE · AMBIENTE · SOCIETÀ</div>
-        <h1>La salute riguarda <span>il mondo in cui viviamo.</span></h1>
-        <p>Un percorso di esplorazione per scoprire come i luoghi, l'ambiente e le scelte quotidiane influenzano il benessere delle persone e delle comunità.</p>
-      </div>
-      <div class="hero-index"><span class="hero-index-number">HP</span><span class="hero-index-label">CONOSCERE<br>· CAPIRE · AGIRE</span></div>
-    </section>
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="EARTH, pagina iniziale">
+        <span class="brand-symbol" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-name">HEALTH <span>PLANET</span></span>
+      </a>
 
-    <section class="exploration" id="exploration">
-      <div class="section-heading">
-        <div><div class="section-kicker">IL MONDO COME AULA</div><h2>Esplora i luoghi<span>.</span></h2></div>
-        <div class="section-description">Scegli una località sul globo oppure cercala per nome. Ogni luogo propone argomenti da osservare e approfondire.</div>
-      </div>
-      <div class="search-area">
-        <div class="search-box">
-          <span class="search-icon">⌕</span>
-          <input type="search" id="citySearch" placeholder="Cerca una città o un Paese..." autocomplete="off">
-          <button id="searchButton" aria-label="Cerca">CERCA</button>
-        </div>
-        <div id="searchMessage" class="search-message"></div>
-      </div>
+      <nav class="main-navigation" aria-label="Navigazione principale">
+        <a href="#exploration" class="nav-link active">Esplora</a>
+        <a href="#routes" class="nav-link" id="routesButton">Percorsi</a>
+        <a href="#project" class="nav-link" id="aboutButton">Il progetto</a>
+      </nav>
 
-      <div class="workspace">
-        <div class="globe-panel">
-          <div class="globe-overlay-top">
-            <div class="globe-label"><span class="status-indicator"></span> ESPLORAZIONE</div>
-            <div class="globe-coordinates">TERRA · VISTA 3D</div>
-          </div>
-          <div id="globe"></div>
-          <div class="globe-overlay-bottom"><span>SELEZIONA UN PUNTO SUL GLOBO</span><span>TRASCINA PER RUOTARE</span></div>
+      <div class="topbar-status"><span class="status-indicator"></span> PROGETTO DIDATTICO</div>
+    </header>
+
+    <main>
+      <!-- PRESENTAZIONE DEL PROGETTO -->
+      <section class="project-intro" id="project">
+        <div class="project-intro-main">
+          <div class="eyebrow"><span class="eyebrow-mark">✚</span> UN PROGETTO DI EDUCAZIONE CIVICA E ALLA SALUTE</div>
+          <h1>EARTH: ONE PLANET,<br><span>ONE RESPONSIBILITY</span></h1>
+          <p class="project-subtitle">Salute, ambiente e tecnologia: un mondo di connessioni</p>
+          <p class="project-description">
+            La salute delle persone è legata a quella del pianeta. Attraverso luoghi,
+            dati e percorsi tematici, questo progetto esplora le connessioni tra
+            ambiente, innovazione tecnologica e benessere delle comunità.
+          </p>
         </div>
 
-        <aside class="information-panel" id="informationPanel">
-          <div id="welcomePanel" class="welcome-panel">
-            <div class="panel-number">01 / PRIMA DI INIZIARE</div>
-            <div class="welcome-illustration">
-              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-              <div class="orbit-core"><span></span></div>
-            </div>
-            <div class="welcome-content">
-              <div class="panel-kicker">BENVENUTO IN HEALTH PLANET</div>
-              <h2>La salute si costruisce anche intorno a noi.</h2>
-              <p>Aria, acqua, alimentazione, territorio e comunità: tanti fattori diversi contribuiscono al nostro benessere. Parti da un luogo e osserva le loro connessioni.</p>
-              <button class="primary-button" id="exploreButton">INIZIA A ESPLORARE <span>→</span></button>
-            </div>
-            <div class="welcome-footer"><span>UN PROGETTO DI EDUCAZIONE ALLA SALUTE</span><span>01</span></div>
-          </div>
-
-          <div id="cityInformation" class="city-information hidden">
-            <button class="back-button" id="backButton"><span>←</span> TORNA AL GLOBO</button>
-            <div class="city-header">
-              <div class="panel-number">02 / SCHEDA DEL TERRITORIO</div>
-              <div id="cityCountry" class="city-country"></div>
-              <h2 id="cityTitle"></h2>
-              <div class="city-header-line"></div>
-              <p id="cityDescription" class="city-description"></p>
-            </div>
-            <div class="city-content">
-              <div class="content-heading"><span>ARGOMENTI DI APPROFONDIMENTO</span><span class="content-heading-line"></span></div>
-              <div id="citySections"></div>
-            </div>
-            <div class="city-footer"><span>HEALTH PLANET</span><span>IMPARARE PER PRENDERSI CURA</span></div>
-          </div>
+        <aside class="project-side-note">
+          <div class="project-side-icon" aria-hidden="true">◎</div>
+          <div class="project-side-label">LA NOSTRA IDEA</div>
+          <p>Osservare il mondo, comprendere le connessioni, riconoscere le responsabilità.</p>
+          <a href="#exploration" class="text-link">Entra nell'atlante <span aria-hidden="true">↓</span></a>
         </aside>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <footer class="site-footer">
-    <div class="footer-brand">HEALTH<span>PLANET</span></div>
-    <div class="footer-description">Un progetto didattico per esplorare salute, ambiente e società.</div>
-    <div class="footer-credit">GLOBO 3D: CESIUM · IMMAGINI: NASA GIBS</div>
-  </footer>
-</div>
-<script type="module" src="./js/main.js"></script>
+      <!-- PERCORSI TEMATICI -->
+      <section class="routes-section" id="routes">
+        <div class="routes-heading">
+          <div>
+            <div class="section-kicker">IMPARARE ATTRAVERSO I TEMI</div>
+            <h2>Percorsi da esplorare</h2>
+          </div>
+          <p>Itinerari tematici per collegare conoscenze, territori e problemi reali.</p>
+        </div>
+
+        <!-- Schede tematiche introduttive. I percorsi interattivi saranno collegati ai dati routes. -->
+        <div class="routes-grid">
+          <article class="route-card route-green">
+            <div class="route-card-top"><span class="route-number">01</span><span class="route-symbol" aria-hidden="true">✚</span></div>
+            <div class="route-category">SALUTE E AMBIENTE</div>
+            <h3>Un pianeta in salute</h3>
+            <p>Inquinamento, qualità dell'aria, acqua e conseguenze sulla salute delle persone.</p>
+            <span class="route-status">PERCORSO TEMATICO</span>
+          </article>
+
+          <article class="route-card route-blue">
+            <div class="route-card-top"><span class="route-number">02</span><span class="route-symbol" aria-hidden="true">⌁</span></div>
+            <div class="route-category">TECNOLOGIA E SOCIETÀ</div>
+            <h3>La tecnologia che ci circonda</h3>
+            <p>Innovazione, strumenti digitali e il loro impatto sulla vita quotidiana e sul benessere.</p>
+            <span class="route-status">PERCORSO TEMATICO</span>
+          </article>
+
+          <article class="route-card route-orange">
+            <div class="route-card-top"><span class="route-number">03</span><span class="route-symbol" aria-hidden="true">⌂</span></div>
+            <div class="route-category">TERRITORIO E COMUNITÀ</div>
+            <h3>Le città del futuro</h3>
+            <p>Spazi urbani, sostenibilità, servizi e condizioni che rendono una comunità più sana.</p>
+            <span class="route-status">PERCORSO TEMATICO</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- ESPLORAZIONE: GLOBO + INFORMAZIONI -->
+      <section class="exploration" id="exploration">
+        <div class="exploration-heading">
+          <div>
+            <div class="section-kicker">ATLANTE INTERATTIVO</div>
+            <h2>Esplora il pianeta</h2>
+          </div>
+          <p>Seleziona una località sul globo o cercala per nome. Scopri i temi che legano quel territorio alla salute, all'ambiente e alla tecnologia.</p>
+        </div>
+
+        <div class="exploration-tools">
+          <label class="search-label" for="citySearch">Trova una città o un Paese</label>
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input type="search" id="citySearch" placeholder="Es. Taranto, Roma, Italia..." autocomplete="off">
+            <button id="searchButton" aria-label="Cerca località">Cerca</button>
+          </div>
+          <div id="searchMessage" class="search-message" aria-live="polite"></div>
+        </div>
+
+        <div class="workspace">
+          <section class="globe-column" aria-label="Globo interattivo">
+            <div class="panel-heading">
+              <div><span class="panel-heading-icon">◎</span><strong>Il pianeta</strong></div>
+              <span class="panel-heading-meta">Mappa interattiva 3D</span>
+            </div>
+
+            <div class="globe-panel">
+              <div class="globe-overlay-top">
+                <div class="globe-label"><span class="status-indicator"></span> ESPLORAZIONE</div>
+                <div class="globe-coordinates">TERRA · VISTA 3D</div>
+              </div>
+              <div id="globe"></div>
+              <div class="globe-overlay-bottom">
+                <span>SELEZIONA UN PUNTO SUL GLOBO</span>
+                <span>TRASCINA PER RUOTARE</span>
+              </div>
+            </div>
+            <p class="globe-caption"><span aria-hidden="true">ⓘ</span> Ruota il globo, avvicinati e seleziona una delle località disponibili.</p>
+          </section>
+
+          <aside class="information-panel" id="informationPanel">
+            <div class="information-panel-heading">
+              <span class="section-kicker">SCHEDA DI APPROFONDIMENTO</span>
+              <span class="info-panel-index">HP / 01</span>
+            </div>
+
+            <div id="welcomePanel" class="welcome-panel">
+              <div class="welcome-illustration" aria-hidden="true">
+                <div class="welcome-leaf leaf-one"></div>
+                <div class="welcome-leaf leaf-two"></div>
+                <div class="welcome-circle"><span class="welcome-cross">+</span></div>
+                <span class="illustration-dot dot-one"></span>
+                <span class="illustration-dot dot-two"></span>
+                <span class="illustration-dot dot-three"></span>
+              </div>
+
+              <div class="welcome-content">
+                <div class="panel-kicker">DA DOVE VUOI COMINCIARE?</div>
+                <h2>Ogni territorio racconta una storia di salute.</h2>
+                <p>
+                  Le condizioni ambientali, le attività umane e le tecnologie
+                  influenzano il benessere delle comunità. Seleziona un luogo
+                  per iniziare a conoscerne le connessioni.
+                </p>
+                <button class="primary-button" id="exploreButton">INIZIA DAL GLOBO <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+
+            <div id="cityInformation" class="city-information hidden">
+              <button class="back-button" id="backButton"><span aria-hidden="true">←</span> TORNA ALLA VISTA GENERALE</button>
+              <div class="city-header">
+                <div class="panel-number">LOCALITÀ SELEZIONATA</div>
+                <div id="cityCountry" class="city-country"></div>
+                <h2 id="cityTitle"></h2>
+                <div class="city-header-line"></div>
+                <p id="cityDescription" class="city-description"></p>
+              </div>
+              <div class="city-content">
+                <div class="content-heading"><span>ARGOMENTI DI APPROFONDIMENTO</span><span class="content-heading-line"></span></div>
+                <div id="citySections"></div>
+              </div>
+              <div class="city-footer"><span>EARTH: ONE PLANET, ONE RESPONSIBILITY</span><span>HEALTH PLANET</span></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">HEALTH <span>PLANET</span></div>
+      <div class="footer-description">Salute, ambiente e tecnologia: un mondo di connessioni.</div>
+      <div class="footer-credit">GLOBO 3D: CESIUM · IMMAGINI: NASA GIBS</div>
+    </footer>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
 </body>
 </html>
