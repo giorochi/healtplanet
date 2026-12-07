@@ -82,17 +82,6 @@ export function addCityMarker(city) {
       outlineColor: Cesium.Color.WHITE,
       outlineWidth: 2,
       disableDepthTestDistance: Number.POSITIVE_INFINITY
-    },
-    label: {
-      text: city.name,
-      font: "14px Arial",
-      fillColor: Cesium.Color.WHITE,
-      outlineColor: Cesium.Color.BLACK,
-      outlineWidth: 3,
-      style: Cesium.LabelStyle.FILL_AND_OUTLINE,
-      pixelOffset: new Cesium.Cartesian2(0, -22),
-      distanceDisplayCondition:
-        new Cesium.DistanceDisplayCondition(0, 12000000)
     }
   });
 
