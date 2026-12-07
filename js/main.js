@@ -62,11 +62,11 @@ async function loadProject() {
 
       if (subjectResponse.ok) {
 
-        const subjectData = await subjectResponse.json();
+       const subjectData = await subjectResponse.json();
 
-        subjectData.forEach(subject => {
-          subjects[subject.id] = subject;
-        });
+subjectData.subjects.forEach(subject => {
+  subjects[subject.id] = subject;
+});
 
       }
 
