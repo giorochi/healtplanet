@@ -1,0 +1,18 @@
+
+{
+  "routes": [
+    {
+      "id": "planet-health",
+      "category": "Salute e ambiente",
+      "title": "Un pianeta in salute",
+      "description": "Un itinerario per comprendere il rapporto tra ambiente, territorio e salute delle persone.",
+      "steps": [
+        {
+          "cityId": "taranto",
+          "focus": "Parti da Taranto per osservare come attività industriali, qualità dell'aria e salute pubblica siano collegate. Consulta gli approfondimenti della scheda della città.",
+          "question": "Quali dati e quali interventi possono aiutare una comunità a proteggere la salute e l'ambiente?"
+        }
+      ]
+    }
+  ]
+}
