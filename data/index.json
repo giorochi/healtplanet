@@ -6,7 +6,8 @@
     "description": "Esplora il mondo attraverso la salute, la scienza e l'ambiente."
   },
   "cities": [
-    "cities/taranto.json"
+    "cities/taranto.json",
+    "cities/roma.json"
   ],
   "routes": [],
   "subjects": "subjects.json"
