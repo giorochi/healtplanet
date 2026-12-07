@@ -1,8 +1,8 @@
+
 import {
   initializeGlobe,
   addCityMarker,
   flyToCity,
-  flyToCoordinates,
   showRouteMarker,
   clearRouteMarkers
 } from "./globe.js";
@@ -12,18 +12,17 @@ let subjects = {};
 let routes = [];
 let activeRoute = null;
 let activeStepIndex = 0;
+let routeCompleted = false;
 
 const welcomePanel = document.getElementById("welcomePanel");
 const cityInformation = document.getElementById("cityInformation");
-const routeInformation = document.getElementById("routeInformation");
-
 const cityTitle = document.getElementById("cityTitle");
 const cityCountry = document.getElementById("cityCountry");
 const cityDescription = document.getElementById("cityDescription");
 const citySections = document.getElementById("citySections");
-
 const searchInput = document.getElementById("citySearch");
 const searchMessage = document.getElementById("searchMessage");
+const backButton = document.getElementById("backButton");
 
 async function loadProject() {
   const response = await fetch("./data/index.json");
@@ -32,9 +31,9 @@ async function loadProject() {
   const index = await response.json();
 
   const cityFiles = await Promise.all(
-    index.cities.map(async path => {
+    (index.cities || []).map(async path => {
       const result = await fetch(`./data/${path}`);
-      if (!result.ok) throw new Error(`Errore nel caricamento: ${path}`);
+      if (!result.ok) throw new Error(`Errore nel caricamento della città: ${path}`);
       return result.json();
     })
   );
@@ -52,7 +51,7 @@ async function loadProject() {
         : subjectData.subjects;
 
       if (!Array.isArray(subjectList)) {
-        throw new TypeError("Il file delle materie non contiene un array 'subjects'.");
+        throw new TypeError("Array 'subjects' non valido.");
       }
 
       subjectList.forEach(subject => {
@@ -67,35 +66,28 @@ async function loadProject() {
 }
 
 async function loadRoutes() {
-  const response = await fetch("./data/routes.json");
-  if (!response.ok) throw new Error("File dei percorsi non disponibile.");
+  try {
+    const response = await fetch("./data/routes.json");
+    if (!response.ok) throw new Error("File dei percorsi non disponibile.");
 
-  const data = await response.json();
-  routes = Array.isArray(data.routes) ? data.routes : [];
+    const data = await response.json();
+    const cityIds = new Set(cities.map(city => city.id));
 
-  if (!routes.length) {
-    throw new Error("Non è stato trovato alcun percorso in routes.json.");
+    routes = (data.routes || []).map(route => {
+      const missingCities = (route.steps || [])
+        .filter(step => !cityIds.has(step.cityId))
+        .map(step => step.cityId);
+
+      return {
+        ...route,
+        available: route.steps?.length > 0 && missingCities.length === 0,
+        missingCities
+      };
+    });
+  } catch (error) {
+    console.warn("Percorsi non disponibili:", error);
+    routes = [];
   }
-}
-
-function selectCity(cityId) {
-  const city = cities.find(item => item.id === cityId);
-  if (!city) return;
-
-  activeRoute = null;
-  clearRouteMarkers();
-
-  welcomePanel.classList.add("hidden");
-  routeInformation.classList.add("hidden");
-  cityInformation.classList.remove("hidden");
-
-  cityCountry.textContent = city.country || "";
-  cityTitle.textContent = city.name || "";
-  cityDescription.textContent = city.description || "";
-
-  renderSections(city);
-  flyToCity(city);
-  searchMessage.textContent = "";
 }
 
 function renderSections(city) {
@@ -157,7 +149,11 @@ function renderSections(city) {
           const tag = document.createElement("span");
           tag.className = "subject-tag";
           tag.textContent = subjectData ? subjectData.name : subjectId;
-          if (subjectData?.color) tag.style.setProperty("--subject-color", subjectData.color);
+
+          if (subjectData?.color) {
+            tag.style.setProperty("--subject-color", subjectData.color);
+          }
+
           subjectContainer.appendChild(tag);
         });
 
@@ -171,128 +167,285 @@ function renderSections(city) {
   });
 }
 
-function startRoute(routeId) {
-  const route = routes.find(item => item.id === routeId);
-  if (!route || !route.steps?.length) return;
-
-  activeRoute = route;
-  activeStepIndex = 0;
-  delete document.getElementById("routeNextButton").dataset.completed;
-
+function renderCity(city) {
   welcomePanel.classList.add("hidden");
-  cityInformation.classList.add("hidden");
-  routeInformation.classList.remove("hidden");
-  searchMessage.textContent = "";
+  cityInformation.classList.remove("hidden");
 
-  renderRouteStep();
-  routeInformation.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  cityCountry.textContent = city.country || "";
+  cityTitle.textContent = city.name || "";
+  cityDescription.textContent = city.description || "";
+
+  renderSections(city);
+  flyToCity(city);
+}
+
+function removeRouteGuidance() {
+  document.getElementById("routeGuidance")?.remove();
+
+  if (backButton) {
+    backButton.classList.remove("hidden");
+  }
+}
+
+function selectCity(cityId) {
+  const city = cities.find(item => item.id === cityId);
+  if (!city) return;
+
+  activeRoute = null;
+  routeCompleted = false;
+
+  clearRouteMarkers();
+  removeRouteGuidance();
+
+  renderCity(city);
+  searchMessage.textContent = "";
+}
+
+function createRouteGuidance() {
+  removeRouteGuidance();
+
+  const panel = document.createElement("section");
+  panel.id = "routeGuidance";
+  panel.className = "route-guidance";
+  panel.setAttribute("aria-live", "polite");
+
+  const top = document.createElement("div");
+  top.className = "route-guidance-top";
+
+  const heading = document.createElement("div");
+  heading.className = "route-guidance-heading";
+
+  const eyebrow = document.createElement("div");
+  eyebrow.className = "route-guidance-eyebrow";
+  eyebrow.id = "routeGuidanceEyebrow";
+
+  const title = document.createElement("h3");
+  title.id = "routeGuidanceTitle";
+
+  heading.append(eyebrow, title);
+
+  const exit = document.createElement("button");
+  exit.type = "button";
+  exit.className = "route-exit-button";
+  exit.textContent = "Esci dal percorso";
+  exit.addEventListener("click", backToWelcome);
+
+  top.append(heading, exit);
+
+  const progressRow = document.createElement("div");
+  progressRow.className = "route-progress-row";
+
+  const progressText = document.createElement("span");
+  progressText.id = "routeGuidanceProgressText";
+
+  const progressTrack = document.createElement("div");
+  progressTrack.className = "route-progress-track";
+
+  const progressFill = document.createElement("div");
+  progressFill.id = "routeGuidanceProgressFill";
+  progressFill.className = "route-progress-fill";
+
+  progressTrack.appendChild(progressFill);
+  progressRow.append(progressText, progressTrack);
+
+  const focus = document.createElement("p");
+  focus.id = "routeGuidanceFocus";
+  focus.className = "route-guidance-focus";
+
+  const question = document.createElement("p");
+  question.id = "routeGuidanceQuestion";
+  question.className = "route-guidance-question";
+
+  const controls = document.createElement("div");
+  controls.className = "route-guidance-controls";
+
+  const previous = document.createElement("button");
+  previous.type = "button";
+  previous.id = "routeGuidancePrevious";
+  previous.className = "route-secondary-button";
+  previous.textContent = "← Tappa precedente";
+  previous.addEventListener("click", previousRouteStep);
+
+  const next = document.createElement("button");
+  next.type = "button";
+  next.id = "routeGuidanceNext";
+  next.className = "route-primary-button";
+  next.textContent = "Prossima tappa →";
+  next.addEventListener("click", nextRouteStep);
+
+  controls.append(previous, next);
+
+  panel.append(top, progressRow, focus, question, controls);
+
+  cityInformation.insertBefore(panel, cityInformation.firstChild);
+
+  if (backButton) {
+    backButton.classList.add("hidden");
+  }
+}
+
+function createRouteGuidanceIfMissing() {
+  if (!document.getElementById("routeGuidance")) {
+    createRouteGuidance();
+  }
 }
 
 function renderRouteStep() {
   if (!activeRoute) return;
 
   const step = activeRoute.steps[activeStepIndex];
+  const city = cities.find(item => item.id === step.cityId);
+
+  if (!city) {
+    searchMessage.textContent =
+      `La città con ID "${step.cityId}" non è presente nell'atlante.`;
+    backToWelcome();
+    return;
+  }
+
+  renderCity(city);
+  createRouteGuidanceIfMissing();
+
   const total = activeRoute.steps.length;
   const current = activeStepIndex + 1;
 
-  document.getElementById("routeEyebrow").textContent =
-    `${activeRoute.category || "PERCORSO TEMATICO"} · TAPPA ${current} DI ${total}`;
-  document.getElementById("routeTitle").textContent = activeRoute.title;
-  document.getElementById("routeStepLocation").textContent = step.location;
-  document.getElementById("routeStepTitle").textContent = step.title;
-  document.getElementById("routeStepContent").textContent = step.content;
-  document.getElementById("routeStepQuestion").textContent =
-    step.question || "";
+  document.getElementById("routeGuidanceEyebrow").textContent =
+    `${(activeRoute.category || "PERCORSO TEMATICO").toUpperCase()} · TAPPA ${current} DI ${total}`;
 
-  const progress = (current / total) * 100;
-  document.getElementById("routeProgressFill").style.width = `${progress}%`;
-  document.getElementById("routeProgressText").textContent =
+  document.getElementById("routeGuidanceTitle").textContent =
+    activeRoute.title;
+
+  document.getElementById("routeGuidanceProgressText").textContent =
     `${current} / ${total}`;
 
-  const subjectContainer = document.getElementById("routeStepSubjects");
-  subjectContainer.replaceChildren();
+  document.getElementById("routeGuidanceProgressFill").style.width =
+    `${(current / total) * 100}%`;
 
-  (step.subjects || []).forEach(subjectId => {
-    const subject = subjects[subjectId];
-    const tag = document.createElement("span");
-    tag.className = "subject-tag";
-    tag.textContent = subject?.name || subjectId;
-    if (subject?.color) tag.style.setProperty("--subject-color", subject.color);
-    subjectContainer.appendChild(tag);
-  });
+  document.getElementById("routeGuidanceFocus").textContent =
+    step.focus ||
+    "Esplora la scheda di questa città e individua i collegamenti con il tema del percorso.";
 
-  const previousButton = document.getElementById("routePreviousButton");
-  const nextButton = document.getElementById("routeNextButton");
+  document.getElementById("routeGuidanceQuestion").textContent =
+    step.question || "";
 
-  previousButton.disabled = activeStepIndex === 0;
-  nextButton.textContent =
-    activeStepIndex === total - 1 ? "CONCLUDI IL PERCORSO" : "PROSSIMA TAPPA";
+  const previous = document.getElementById("routeGuidancePrevious");
+  const next = document.getElementById("routeGuidanceNext");
+
+  previous.disabled = activeStepIndex === 0;
+
+  next.textContent =
+    activeStepIndex === total - 1
+      ? "Concludi il percorso"
+      : "Prossima tappa →";
 
   showRouteMarker({
-    id: `${activeRoute.id}-${step.id}`,
-    name: step.location,
-    longitude: step.longitude,
-    latitude: step.latitude
+    id: `${activeRoute.id}-${city.id}`,
+    name: city.name,
+    longitude: city.coordinates.longitude,
+    latitude: city.coordinates.latitude
   });
+}
 
-  flyToCoordinates(step.longitude, step.latitude, step.height || 1800000);
+function startRoute(routeId) {
+  const route = routes.find(item => item.id === routeId);
+
+  if (!route || !route.available) return;
+
+  activeRoute = route;
+  activeStepIndex = 0;
+  routeCompleted = false;
+  searchMessage.textContent = "";
+
+  renderRouteStep();
+
+  cityInformation.scrollIntoView({
+    behavior: "smooth",
+    block: "nearest"
+  });
 }
 
 function nextRouteStep() {
-  if (!activeRoute) return;
+  if (!activeRoute || routeCompleted) return;
 
   if (activeStepIndex < activeRoute.steps.length - 1) {
-    activeStepIndex += 1;
+    activeStepIndex++;
     renderRouteStep();
   } else {
-    showRouteCompletion();
+    routeCompleted = true;
+
+    document.getElementById("routeGuidanceEyebrow").textContent =
+      "PERCORSO COMPLETATO";
+
+    document.getElementById("routeGuidanceFocus").textContent =
+      `Hai completato «${activeRoute.title}». Puoi tornare all'atlante e scegliere una città da esplorare liberamente.`;
+
+    document.getElementById("routeGuidanceQuestion").textContent = "";
+
+    document.getElementById("routeGuidancePrevious").disabled = true;
+
+    const next = document.getElementById("routeGuidanceNext");
+    next.textContent = "Torna all'atlante";
+    next.onclick = backToWelcome;
   }
 }
 
 function previousRouteStep() {
-  if (!activeRoute || activeStepIndex === 0) return;
-  activeStepIndex -= 1;
+  if (!activeRoute || routeCompleted || activeStepIndex === 0) return;
+
+  activeStepIndex--;
   renderRouteStep();
 }
 
-function showRouteCompletion() {
-  const routeTitle = activeRoute.title;
-  document.getElementById("routeEyebrow").textContent = "PERCORSO COMPLETATO";
-  document.getElementById("routeStepLocation").textContent = "HAI RAGGIUNTO LA FINE DEL VIAGGIO";
-  document.getElementById("routeStepTitle").textContent = "Esplorazione completata";
-  document.getElementById("routeStepContent").textContent =
-    `Hai completato «${routeTitle}». Puoi tornare all'atlante e scegliere un altro percorso o una località da esplorare.`;
-  document.getElementById("routeStepQuestion").textContent =
-    "Continua a osservare il pianeta: ogni territorio offre nuove connessioni da scoprire.";
-  document.getElementById("routeProgressFill").style.width = "100%";
-  document.getElementById("routeProgressText").textContent =
-    `${activeRoute.steps.length} / ${activeRoute.steps.length}`;
+function initializeRouteCards() {
+  const knownIds = [
+    "planet-health",
+    "technology-society",
+    "cities-future"
+  ];
 
-  document.getElementById("routeStepSubjects").replaceChildren();
-  document.getElementById("routePreviousButton").disabled = true;
-  document.getElementById("routeNextButton").textContent = "TORNA ALL'ATLANTE";
-  document.getElementById("routeNextButton").dataset.completed = "true";
-}
+  document.querySelectorAll(".route-card").forEach((card, index) => {
+    const routeId = card.dataset.routeId || knownIds[index];
+    if (!routeId) return;
 
-function exitRoute() {
-  activeRoute = null;
-  clearRouteMarkers();
-  routeInformation.classList.add("hidden");
-  cityInformation.classList.add("hidden");
-  welcomePanel.classList.remove("hidden");
+    card.dataset.routeId = routeId;
 
-  const nextButton = document.getElementById("routeNextButton");
-  delete nextButton.dataset.completed;
-  nextButton.textContent = "PROSSIMA TAPPA";
-  document.getElementById("routeProgressFill").style.width = "0%";
-  document.getElementById("routeProgressText").textContent = "";
+    const route = routes.find(item => item.id === routeId);
+
+    card.setAttribute("tabindex", "0");
+    card.setAttribute("role", "button");
+
+    if (!route || !route.available) {
+      card.classList.add("route-card-unavailable");
+      card.setAttribute("aria-disabled", "true");
+
+      const status = card.querySelector(".route-status");
+      if (status) {
+        status.textContent = "IN PREPARAZIONE · CITTÀ DA AGGIUNGERE";
+      }
+
+      return;
+    }
+
+    card.classList.remove("route-card-unavailable");
+    card.setAttribute("aria-disabled", "false");
+
+    card.addEventListener("click", () => startRoute(routeId));
+
+    card.addEventListener("keydown", event => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        startRoute(routeId);
+      }
+    });
+  });
 }
 
 function searchCity() {
   const query = searchInput.value.trim().toLowerCase();
 
   if (!query) {
-    searchMessage.textContent = "Inserisci il nome di una città o di un Paese.";
+    searchMessage.textContent =
+      "Inserisci il nome di una città o di un Paese.";
     return;
   }
 
@@ -310,8 +463,15 @@ function searchCity() {
 }
 
 function backToWelcome() {
+  activeRoute = null;
+  routeCompleted = false;
+
+  clearRouteMarkers();
+  removeRouteGuidance();
+
   cityInformation.classList.add("hidden");
   welcomePanel.classList.remove("hidden");
+
   searchInput.value = "";
   searchMessage.textContent = "";
 }
@@ -324,8 +484,7 @@ function initializeNavigation() {
     if (event.key === "Enter") searchCity();
   });
 
-  document.getElementById("backButton")
-    .addEventListener("click", backToWelcome);
+  backButton.addEventListener("click", backToWelcome);
 
   document.getElementById("exploreButton")
     .addEventListener("click", () => {
@@ -335,28 +494,7 @@ function initializeNavigation() {
       });
     });
 
-  document.querySelectorAll("[data-route-id]").forEach(button => {
-    button.addEventListener("click", () => {
-      startRoute(button.dataset.routeId);
-    });
-  });
-
-  document.getElementById("routePreviousButton")
-    .addEventListener("click", previousRouteStep);
-
-  document.getElementById("routeNextButton")
-    .addEventListener("click", () => {
-      const button = document.getElementById("routeNextButton");
-      if (button.dataset.completed === "true") {
-        exitRoute();
-        delete button.dataset.completed;
-      } else {
-        nextRouteStep();
-      }
-    });
-
-  document.getElementById("routeExitButton")
-    .addEventListener("click", exitRoute);
+  initializeRouteCards();
 }
 
 function initializeGlobeEvents() {
@@ -374,10 +512,11 @@ async function start() {
     initializeGlobeEvents();
   } catch (error) {
     console.error("HEALTH PLANET:", error);
-    document.getElementById("welcomePanel").innerHTML = `
+
+    welcomePanel.innerHTML = `
       <div class="panel-number">ERRORE DI CARICAMENTO</div>
       <h2>Impossibile caricare l'atlante.</h2>
-      <p>Controlla la connessione e riprova.</p>
+      <p>Controlla la connessione e verifica i file in data/.</p>
     `;
   }
 }
