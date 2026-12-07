@@ -18,7 +18,6 @@
 
 <body>
   <div class="page-shell">
-
     <header class="topbar">
       <a class="brand" href="./index.html" aria-label="EARTH, pagina iniziale">
         <span class="brand-symbol" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -35,7 +34,6 @@
     </header>
 
     <main>
-      <!-- PRESENTAZIONE DEL PROGETTO -->
       <section class="project-intro" id="project">
         <div class="project-intro-main">
           <div class="eyebrow"><span class="eyebrow-mark">✚</span> UN PROGETTO DI EDUCAZIONE CIVICA E ALLA SALUTE</div>
@@ -56,7 +54,6 @@
         </aside>
       </section>
 
-      <!-- PERCORSI TEMATICI -->
       <section class="routes-section" id="routes">
         <div class="routes-heading">
           <div>
@@ -66,14 +63,13 @@
           <p>Itinerari tematici per collegare conoscenze, territori e problemi reali.</p>
         </div>
 
-        <!-- Schede tematiche introduttive. I percorsi interattivi saranno collegati ai dati routes. -->
         <div class="routes-grid">
           <article class="route-card route-green">
             <div class="route-card-top"><span class="route-number">01</span><span class="route-symbol" aria-hidden="true">✚</span></div>
             <div class="route-category">SALUTE E AMBIENTE</div>
             <h3>Un pianeta in salute</h3>
             <p>Inquinamento, qualità dell'aria, acqua e conseguenze sulla salute delle persone.</p>
-            <span class="route-status">PERCORSO TEMATICO</span>
+            <button class="route-start-button" type="button" data-route-id="planet-health">INIZIA IL PERCORSO <span aria-hidden="true">→</span></button>
           </article>
 
           <article class="route-card route-blue">
@@ -81,7 +77,7 @@
             <div class="route-category">TECNOLOGIA E SOCIETÀ</div>
             <h3>La tecnologia che ci circonda</h3>
             <p>Innovazione, strumenti digitali e il loro impatto sulla vita quotidiana e sul benessere.</p>
-            <span class="route-status">PERCORSO TEMATICO</span>
+            <button class="route-start-button" type="button" data-route-id="technology-society">INIZIA IL PERCORSO <span aria-hidden="true">→</span></button>
           </article>
 
           <article class="route-card route-orange">
@@ -89,12 +85,11 @@
             <div class="route-category">TERRITORIO E COMUNITÀ</div>
             <h3>Le città del futuro</h3>
             <p>Spazi urbani, sostenibilità, servizi e condizioni che rendono una comunità più sana.</p>
-            <span class="route-status">PERCORSO TEMATICO</span>
+            <button class="route-start-button" type="button" data-route-id="cities-future">INIZIA IL PERCORSO <span aria-hidden="true">→</span></button>
           </article>
         </div>
       </section>
 
-      <!-- ESPLORAZIONE: GLOBO + INFORMAZIONI -->
       <section class="exploration" id="exploration">
         <div class="exploration-heading">
           <div>
@@ -177,6 +172,28 @@
                 <div id="citySections"></div>
               </div>
               <div class="city-footer"><span>EARTH: ONE PLANET, ONE RESPONSIBILITY</span><span>HEALTH PLANET</span></div>
+            </div>
+
+            <div id="routeInformation" class="route-information hidden">
+              <button class="back-button" id="routeExitButton"><span aria-hidden="true">←</span> ESCI DAL PERCORSO</button>
+              <div class="route-progress-header">
+                <span id="routeEyebrow" class="panel-number">PERCORSO TEMATICO</span>
+                <span id="routeProgressText" class="route-progress-text"></span>
+              </div>
+              <h2 id="routeTitle" class="route-panel-title"></h2>
+              <div class="route-progress-track"><div id="routeProgressFill" class="route-progress-fill"></div></div>
+              <div id="routeStepLocation" class="route-step-location"></div>
+              <h3 id="routeStepTitle" class="route-step-title"></h3>
+              <p id="routeStepContent" class="route-step-content"></p>
+              <div id="routeStepSubjects" class="block-subjects route-step-subjects"></div>
+              <div class="route-question">
+                <span class="route-question-label">FERMATI A RIFLETTERE</span>
+                <p id="routeStepQuestion"></p>
+              </div>
+              <div class="route-controls">
+                <button id="routePreviousButton" class="route-previous-button" type="button" disabled>INDIETRO</button>
+                <button id="routeNextButton" class="route-next-button" type="button">PROSSIMA TAPPA</button>
+              </div>
             </div>
           </aside>
         </div>
