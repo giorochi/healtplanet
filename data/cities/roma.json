@@ -1,0 +1,78 @@
+
+{
+  "id": "roma ",
+  "name": "Roma",
+  "country": "Italia",
+  "coordinates": {
+    "latitude": 41.8931,
+    "longitude": 12.4828
+  },
+  "description": "Una città affacciata sul Mar Ionio, dove ambiente, industria e salute pubblica si incontrano.",
+  "topics": [
+    "inquinamento atmosferico",
+    "salute respiratoria",
+    "ambiente",
+    "salute pubblica"
+  ],
+  "sections": [
+    {
+      "id": "articoli",
+      "title": "Diritto: La tutela costituzionale di salute e ambiente",
+      "description": "La Costituzione italiana riconosce che il benessere dell'individuo non può essere separato dalla qualità del territorio in cui vive, creando un sistema di tutele intrecciate tra loro:",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Articolo 32 (Il diritto alla salute):",
+          "content": "La Repubblica tutela la salute come fondamentale diritto dell'individuo e interesse della collettività, garantendo cure gratuite agli indigenti. Questo articolo sancisce inoltre la libertà di scelta terapeutica: nessuno può essere obbligato a un determinato trattamento sanitario se non per disposizione di legge, e sempre nel rispetto della persona umana.",
+          "subjects": [
+            "diritto"
+          ]
+        },
+         {
+          "type": "image",
+          "url": "https://www.avvocatobiagioriccio.com/scritti-giuridici/la-bellezza-della-nostra-costituzione/"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Articolo 9 (La tutela dell'ambiente):",
+          "content": "Modificato con la riforma costituzionale del 2022, l'articolo affida alla Repubblica non solo la tutela del paesaggio e del patrimonio storico e artistico, ma anche la protezione dell'ambiente, della biodiversità e degli ecosistemi, anche nell'interesse delle future generazioni. Viene inoltre introdotto il principio della tutela degli animali.",
+          "subjects": [
+            "diritto"
+          ]
+        },
+    {
+          "type": "text",
+          "title": "Articolo 41 (I limiti dell'iniziativa economica):",
+          "content": "L'iniziativa economica privata è libera, ma la Costituzione stabilisce limiti precisi: non può svolgersi in contrasto con l'utilità sociale o in modo da recare danno alla salute, all'ambiente, alla sicurezza, alla libertà e alla dignità umana. La legge indirizza e coordina l'attività economica pubblica e privata affinché persegua anche fini sociali e ambientali.",
+          "subjects": [
+            "diritto"
+          ]
+        },
+      ]
+    },
+ {
+      "id": "ssn",
+      "title": "Educazione Civica: Il Servizio Sanitario Nazionale (SSN)",
+      "description": "Per dare concreta attuazione all'Articolo 32, l'Italia ha istituito nel 1978, con la legge n. 833, il Servizio Sanitario Nazionale (SSN), superando il precedente sistema mutualistico (che garantiva assistenza solo ai lavoratori iscritti a specifiche casse mutue) per creare un modello pubblico e solidale.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "I tre principi cardine del SSN:",
+          "content": "1. Universalità: L'assistenza sanitaria è estesa a tutta la popolazione presente sul territorio, senza distinzioni di condizioni individuali, sociali o di reddito.\n2. Uguaglianza: Tutti i cittadini hanno diritto alle medesime prestazioni a parità di bisogno sanitario, senza alcuna discriminazione.\n3. Equità: A tutti i cittadini deve essere garantita parità di accesso in rapporto a uguali bisogni di salute, superando le disuguaglianze geografiche ed economiche.",
+          "subjects": [
+            "diritto"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "L'organizzazione e le prestazioni:",
+          "content": "1.SSN: È il complesso delle funzioni, delle strutture, dei servizi e delle attività destinati alla promozione, al mantenimento e al recupero della salute fisica e psichica di tutta la popolazione.\n2.ASL (Aziende Sanitarie Locali): Sono gli enti pubblici che organizzano ed erogano concretamente i servizi sanitari sul territorio regionale e locale (ospedali, consultori, medicina di base, prevenzione).\n3.LEA (Livelli Essenziali di Assistenza): Sono le prestazioni e i servizi che il Servizio Sanitario Nazionale è tenuto a fornire a tutti i cittadini, gratuitamente o dietro pagamento di una quota di partecipazione (ticket), con le risorse pubbliche raccolte attraverso la fiscalità generale.",
+          "subjects": [
+            "diritto"
+          ]
+        }
+      ]
+    }
+  ]
+}
