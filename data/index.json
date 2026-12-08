@@ -8,7 +8,8 @@
   "cities": [
     "cities/taranto.json",
     "cities/roma.json",
-    "cities/bruxelles.json"
+    "cities/bruxelles.json",
+    "cities/ginevra.json"
   ],
   "routes": [],
   "subjects": "subjects.json"
