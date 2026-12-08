@@ -21,6 +21,11 @@
           "cityId": "ginevra",
           "focus": "Analiziamo Ginevra per capire l'Organizzazione Mondiale della Sanità",
           "question": "Come si esprimono le leggi italiane sulla questione??"
+        },
+        {
+          "cityId": "newyork",
+          "focus": "Analiziamo New York per capire l'Organizzazione delle Nazioni Unite",
+          "question": "Come si esprimono le leggi italiane sulla questione??"
         }
       ]
     }
