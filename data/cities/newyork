@@ -1,1 +1,75 @@
 
+{
+  "id": "newyork",
+  "name": "New York",
+  "country": "Stati Uniti",
+  "coordinates": {
+    "latitude": 40.7496,
+    "longitude": 73.9679
+  },
+  "description": "ONU: I DIRITTI UMANI E LA RESPONSABILITÀ GLOBALE",
+  "topics": [
+    "inquinamento atmosferico",
+    "salute respiratoria",
+    "ambiente",
+    "salute pubblica"
+  ],
+  "sections": [
+    {
+      "id": "diritto",
+      "title": "I Diritti Umani Fondamentali e il Riconoscimento Ambientale",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Dichiarazione Universale dei Diritti Umani (1948)",
+          "content": "Approvata dall'Assemblea Generale delle Nazioni Unite con sede a New York a seguito della Seconda Guerra Mondiale, rappresenta la pietra miliare del diritto internazionale per la dignità umana"
+         
+        },
+        
+        {
+          "type": "text",
+          "title": "Articolo 25:",
+          "content": "Sancisce che ogni individuo ha diritto a un livello di vita adeguato che assicuri la **salute e il benessere** suo e della sua famiglia, inclusi l'alimentazione, il vestiario, l'abitazione, le cure mediche e i servizi sociali necessari"
+        },
+        {
+          "type": "text",
+          "title": "Lo Storico Riconoscimento del 2022:",
+          "content": "Nel luglio 2022, l'Assemblea Generale delle Nazioni Unite ha compiuto uno storico passo avanti riconoscendo ufficialmente il diritto a un ambiente pulito, sano e sostenibile*come un diritto umano universale. Questo atto stabilisce in modo inequivocabile che la salute delle persone non può essere disgiunta dalla salute dell'ecosistema globale"
+          
+        },
+ {
+          "type": "image",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsWMJJJ3Iu1gIUMeFHY1Ugw0ZZlP4fCBpXtsC6wIwjBQ&s=10"
+        }
+      ]
+    },
+ {
+      "id": "scienza",
+      "title": "Agenda 2030: Gli Obiettivi di Sviluppo Sostenibile (SDGs)",
+      "description": "«L'Agenda 2030 dell'ONU costituisce il piano d'azione globale per guidare il mondo verso la sostenibilità. Tra i 17 obiettivi, sei in particolare intrecciano la salute, la scienza e l'educazione civica:»",
+      "blocks": [
+        {
+          "type": "image",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD8QPWXeW9kVIE9SYkylBObbIpMe26uIvRlUSIgC0LAg&s=10"
+        },
+        {
+          "type": "text",
+          "title": "Obiettivo 3 – Salute e benessere:",
+          "content": "Garantire una vita sana e promuovere il benessere per tutti a tutte le età, riducendo le patologie derivanti da inquinamento e stili di vita non sostenibili."
+          
+        },
+        {
+          "type": "text",
+          "title": "Obiettivo 6 – Acqua pulita e servizi igienico-sanitari:",
+          "content": "Garantire a tutti la disponibilità e la gestione sostenibile dell'acqua, risorsa primaria minacciata da contaminanti chimici e microplastiche.  "
+          
+        },
+        {
+          "type": "text",
+          "title": "Obiettivo 12 – Consumo e produzione responsabili:",
+          "content": "Promuovere modelli di produzione sostenibili, riducendo l'abuso di risorse fossili e la generazione di rifiuti non biodegradabili."
+        }
+      ]
+    }
+  ]
+}
