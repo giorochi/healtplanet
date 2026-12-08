@@ -1,1 +1,87 @@
 
+{
+  "id": "bruxelles",
+  "name": "Bruxelles",
+  "country": "Belgio",
+  "coordinates": {
+    "latitude": 50.8467,
+    "longitude": 4.3524
+  },
+  "description": "UNIONE EUROPEA: LE LEGGI PER PROTEGGERE IL PIANETA",
+  "topics": [
+    "inquinamento atmosferico",
+    "salute respiratoria",
+    "ambiente",
+    "salute pubblica"
+  ],
+  "sections": [
+    {
+      "id": "diritto",
+      "title": "La cornice normativa europea",
+      "description": "La Costituzione italiana riconosce che il benessere dell'individuo non può essere separato dalla qualità del territorio in cui vive, creando un sistema di tutele intrecciate tra loro:",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Principio di Precauzione:",
+          "content": "Stabilisce che, quando un'attività o sostanza presenta un rischio di danno grave o irreversibile per l'ambiente o la salute pubblica, l'assenza di un'assoluta certezza scientifica non deve ritardare l'adozione di misure preventive",
+          "subjects": [
+            "diritto"
+          ]
+        },
+         {
+          "type": "image",
+          "url": "https://martinaway.com/wp-content/uploads/2018/05/Quartiere-Europeo-Bruxelles.jpg"
+        },
+        {
+          "type": "text",
+          "title": "Principio «Chi inquina paga»:",
+          "content": "Impone la responsabilità economica ai soggetti inquinanti, chiamati a sostenere i costi della prevenzione, della riduzione e della bonifica dei danni ambientali",
+          "subjects": [
+            "diritto"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Direttiva Europea 2019/904",
+          "content": "È l'atto normativo che vieta l'immissione sul mercato di determinati prodotti in plastica monouso e la vendita di microplastiche sintetiche aggiunte intenzionalmente",
+          "subjects": [
+            "diritto"
+          ]
+        }
+      ]
+    },
+ {
+      "id": "scienza",
+      "title": "Il Collegamento con le Scienze: Dalle molecole alle leggi",
+      "description": "«La scienza individua i rischi, il diritto stabilisce le regole per prevenirli.»",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ZGL2uFQpQifBMUuAtiSP0O1NzEwXXaNm6fbR6jGaCVNslfmnwxMc2O8&s=10"
+        },
+        {
+          "type": "text",
+          "title": "Come la chimica individua il rischio:",
+          "content": "La chimica dei materiali mostra che i polimeri sintetici della plastica sono formati da catene con forti legami covalenti. Non potendo essere biodegradati efficientemente da corredi enzimatici microbici, questi materiali si frammentano per degradazione foto-ossidativa (raggi UV) e abrasione meccanica, trasformandosi in microplastiche diffuse negli ecosistemi e nella catena alimentare",
+          "subjects": [
+            "diritto",
+            "scienze naturali"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Come il diritto stabilisce le regole:",
+          "content": "Sulla base delle evidenze chimiche e tossicologiche, il diritto comunitario interviene per fermare la produzione e la dispersione dell'inquinante all'origine",
+          "subjects": [
+            "diritto"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Dalla conoscenza alla norma:",
+          "content": "La Direttiva europea del 2019 (SUP) è un ottimo esempio concreto di come le conoscenze scientifiche possano e debbano diventare norme vincolanti a tutela della salute pubblica e dell'ambiente"
+        }
+      ]
+    }
+  ]
+}
