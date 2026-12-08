@@ -16,6 +16,11 @@
           "cityId": "bruxelles",
           "focus": "Analiziamo Bruxelles per capire i regolamenti europei",
           "question": "Come si esprimono le leggi italiane sulla questione??"
+        },
+        {
+          "cityId": "ginevra",
+          "focus": "Analiziamo Ginevra per capire l'Organizzazione Mondiale della Sanità",
+          "question": "Come si esprimono le leggi italiane sulla questione??"
         }
       ]
     }
