@@ -30,7 +30,7 @@
         },
          {
           "type": "image",
-          "url": "https://martinaway.com/wp-content/uploads/2018/05/Quartiere-Europeo-Bruxelles.jpg"
+          "image": "https://martinaway.com/wp-content/uploads/2018/05/Quartiere-Europeo-Bruxelles.jpg"
         },
         {
           "type": "text",
@@ -57,7 +57,7 @@
       "blocks": [
         {
           "type": "image",
-          "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ZGL2uFQpQifBMUuAtiSP0O1NzEwXXaNm6fbR6jGaCVNslfmnwxMc2O8&s=10"
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ZGL2uFQpQifBMUuAtiSP0O1NzEwXXaNm6fbR6jGaCVNslfmnwxMc2O8&s=10"
         },
         {
           "type": "text",
