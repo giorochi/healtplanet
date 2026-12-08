@@ -1,0 +1,70 @@
+
+{
+  "id": "ginevra",
+  "name": "Ginevra",
+  "country": "Svizzera",
+  "coordinates": {
+    "latitude": 46.2335,
+    "longitude": 6.1341
+  },
+  "description": "ORGANIZZAZIONE MONDIALE DELLA SANITÀ (OMS)",
+  "topics": [
+    "inquinamento atmosferico",
+    "salute respiratoria",
+    "ambiente",
+    "salute pubblica"
+  ],
+  "sections": [
+    {
+      "id": "diritto",
+      "title": "Diritto Universale alla Salute e Collaborazione Internazionale",
+      "blocks": [
+        {
+          "type": "image",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoDJ_2Hdn1Rfg7QG3XfKvoL40hitUw-1nyM7hu-9vRsA&s=10"
+        },
+        {
+          "type": "text",
+          "title": "Il Diritto Universale alla Salute:",
+          "content": "A livello internazionale, l'**Articolo 25 della Dichiarazione Universale dei Diritti Umani** (1948) e le successive risoluzioni ONU riconoscono la salute e un ambiente pulito, sano e sostenibile come diritti fondamentali di ogni essere umano"
+        },
+        
+        {
+          "type": "text",
+          "title": "Ginevra e la Cooperazione Globale::",
+          "content": "Come sede dell'**Organizzazione Mondiale della Sanità (OMS)**, la città di Ginevra rappresenta il centro nevralgico della cooperazione sanitaria internazionale. Le grandi sfide per la salute non possono essere affrontate dai singoli Stati in modo isolato: richiedono protocolli condivisi, standard normativi omogenei e il superamento delle frontiere nazionali per tutelare l'intera popolazione globale."
+        }
+         
+      ]
+    },
+ {
+      "id": "inquinamento",
+      "title": "Inquinamento Ambientale e Salute: Un Problema Senza Confini",
+      "description": "«Le malattie causate dall'inquinamento non riguardano soltanto il singolo Paese: sono un problema mondiale che richiede soluzioni globali e condivise.»",
+      "blocks": [
+        {
+          "type": "image",
+          "image": "https://www.greenpeace.org/static/planet4-italy-stateless/2018/11/460ec95d-gp0strf5f_medium_res.jpg"
+        },
+        
+        {
+          "type": "text",
+          "title": "L'Impatto Globale dell'Inquinamento:",
+          "content": "Gli inquinanti atmosferici, i rifiuti chimici e la frammentazione delle plastiche non rimangono circoscritti al territorio in cui vengono prodotti. Attraverso le correnti aeree, le acque marine e il commercio globale, la contaminazione si diffonde su scala planetaria",
+          "subjects": [
+            "diritto",
+            "scienze naturali"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Bioaccumulo e Malattie Ambientali:",
+          "content": "La tossicologia e la biologia dimostrano come sostanze tossiche ed interferenti endocrini (come BPA e ftalati) generino stress ossidativo, infiammazione cronica e patologie sistemiche lungo l'intera catena alimentare, esponendo le popolazioni di tutto il mondo a rischi sanitari crescenti",
+          "subjects": [
+            "diritto"
+          ]
+        }
+      ]
+    }
+  ]
+}
