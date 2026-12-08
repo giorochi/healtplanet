@@ -223,6 +223,11 @@ function createRouteGuidance() {
   title.id = "routeGuidanceTitle";
 
   heading.append(eyebrow, title);
+  const description = document.createElement("p");
+description.id = "routeGuidanceDescription";
+description.className = "route-guidance-description";
+
+heading.append(description);
 
   const exit = document.createElement("button");
   exit.type = "button";
@@ -314,6 +319,8 @@ function renderRouteStep() {
 
   document.getElementById("routeGuidanceTitle").textContent =
     activeRoute.title;
+  document.getElementById("routeGuidanceDescription").textContent =
+  activeRoute.description || "";
 
   document.getElementById("routeGuidanceProgressText").textContent =
     `${current} / ${total}`;
