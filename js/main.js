@@ -396,49 +396,37 @@ function previousRouteStep() {
   renderRouteStep();
 }
 
+
 function initializeRouteCards() {
-  const knownIds = [
-    "planet-health",
-    "technology-society",
-    "cities-future"
-  ];
+  const cards = document.querySelectorAll(".route-card");
 
-  document.querySelectorAll(".route-card").forEach((card, index) => {
-    const routeId = card.dataset.routeId || knownIds[index];
-    if (!routeId) return;
+  cards.forEach(card => {
+    const button = card.querySelector(".route-start-button");
+    if (!button) return;
 
-    card.dataset.routeId = routeId;
-
+    const routeId = button.dataset.routeId;
     const route = routes.find(item => item.id === routeId);
 
-    card.setAttribute("tabindex", "0");
-    card.setAttribute("role", "button");
-
     if (!route || !route.available) {
-      card.classList.add("route-card-unavailable");
-      card.setAttribute("aria-disabled", "true");
-
-      const status = card.querySelector(".route-status");
-      if (status) {
-        status.textContent = "IN PREPARAZIONE · CITTÀ DA AGGIUNGERE";
-      }
-
+      button.disabled = true;
+      button.textContent = "PERCORSO NON DISPONIBILE";
       return;
     }
 
-    card.classList.remove("route-card-unavailable");
-    card.setAttribute("aria-disabled", "false");
+    // Aggiorna i contenuti della card dal routes.json
+    const category = card.querySelector(".route-category");
+    const title = card.querySelector("h3");
+    const description = card.querySelector("p");
 
-    card.addEventListener("click", () => startRoute(routeId));
+    if (category) category.textContent = route.category || "";
+    if (title) title.textContent = route.title || "";
+    if (description) description.textContent = route.description || "";
 
-    card.addEventListener("keydown", event => {
-      if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        startRoute(routeId);
-      }
-    });
+    button.disabled = false;
+    button.addEventListener("click", () => startRoute(routeId));
   });
 }
+
 
 function searchCity() {
   const query = searchInput.value.trim().toLowerCase();
