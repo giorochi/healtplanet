@@ -1,0 +1,94 @@
+
+{
+  "id": "fuochi",
+  "name": "Giugliano in Campania (NA)",
+  "country": "Italia",
+  "coordinates": {
+    "latitude": 40.9284,
+    "longitude": 14.2011
+  },
+  "description": "TERRA DEI FUOCHI (NAPOLI E CASERTA) – QUANDO L'INQUINAMENTO DISTRUGGE LA SALUTE",
+  "topics": [
+    "inquinamento atmosferico",
+    "salute respiratoria",
+    "ambiente",
+    "salute pubblica"
+  ],
+  "sections": [
+    {
+      "id": "diritto",
+      "title": "Inquadramento e Definizione ISPRA",
+      "blocks": [
+         {
+          "type": "image",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJVr6bZZLtPpxmkKYWgguoEyH02-UmwJE2T2o7o0i_nQ&s=10"
+        },
+        {
+          "type": "text",
+          "title": "L'Area Interessata:",
+          "content": "L'ISPRA (Istituto Superiore per la Protezione e la Ricerca Ambientale) individua la **Terra dei Fuochi** nel territorio compreso tra le province di **Napoli e Caserta**, storicamente colpito dallo smaltimento illegale di rifiuti industriali ed urbani e dalla presenza reiterata di roghi tossici."
+         
+        },
+        
+        {
+          "type": "text",
+          "title": "Le Matrici Ambientali Contaminate:",
+          "content": "Questo fenomeno ecocriminale ha provocato la contaminazione sistematica e profonda del terreno, delle falde acquifere e dell'aria, compromettendo gravemente la sicurezza ambientale di una vasta area agricola ed altamente abitata."
+        }
+        
+
+      ]
+    },
+ {
+      "id": "scienza",
+      "title": "Biologia e Chimica: Le Vie di Penetrazione e i Rischi Tossicologici",
+      
+      "blocks": [
+        {
+          "type": "image",
+          "image": "https://cloud3.nurse24.it/images/infermieri/malattie-infettive.jpg"
+        },
+        {
+          "type": "text",
+          "title": "Le Tre Vie di Ingresso nell'Organismo",
+          "content": "In biologia e medicina ambientale, i contaminanti e le sostanze tossiche penetrano nel corpo umano attraverso tre vie primarie: \n1. **Inalazione:** fumi, diossine e particolati sottili sollevati dai roghi tossici e dalle combustioni incontrollate di rifiuti. \n2. **Ingestione:** acqua contaminata attinta da falde idriche compromesse e alimenti coltivati su suoli inquinati. \n3. **Contatto diretto o catena alimentare:** consumo di prodotti agricoli e zootecnici esposti agli inquinanti."
+          
+        },
+        {
+          "type": "text",
+          "title": "Bioaccumulo e Biomagnificazione:",
+          "content": "Molte sostanze chimiche e frammenti inquinanti non vengono biodegradati dai naturali corredi enzimatici. Tramite il **bioaccumulo**, la concentrazione tossica aumenta all'interno del singolo organismo nel corso del tempo; con la **biomagnificazione**, l'inquinante risale i diversi livelli trofici della catena alimentare, accumulandosi progressivamente nei tessuti fino ad arrivare sulle tavole umane."
+          
+        },
+        {
+          "type": "text",
+          "title": "Fisiopatologia cellulare:",
+          "content": "A livello molecolare, l'esposizione prolungata a questi agenti chimici innesca **stress ossidativo**, **infiammazione cronica**, **danni diretti al DNA** (con rischio di mutazioni e neoplasie) ed **interferenza endocrina**"
+        }
+      ]
+    }
+    {
+      "id": "etica",
+      "title": "Etica e Testimonianza Civile: L'Inchiesta di Nadia Toffa",
+       "description": "«La difesa della salute e dell'ambiente è una battaglia scientifica, un'esigenza di giustizia sociale e un dovere etico e morale.»",
+      "blocks": [
+        {
+          "type": "image",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgJr8OHie3cSH4VyES5_N5BGcVm24ZQV76_0goEgfnyA&s=10"
+        },
+        {
+          "type": "text",
+          "title": "Il Giornalismo d'Inchiesta come Risveglio della Coscienza Civica:",
+          "content": "La figura di Nadia Toffa rappresenta un ponte fondamentale tra l'indagine sul campo, l'evidenza scientifica e la sensibilizzazione dell'opinione pubblica. Con le sue inchieste giornalistiche nella Terra dei Fuochi (così come a Taranto), ha dato voce e visibilità alle denunce delle popolazioni locali e ai dati epidemiologici sugli eccessi di tumori pediatrici e patologie ambientali"
+          
+        },
+        {
+          "type": "text",
+          "title": "Ecologia Integrale e Lotta alla <<Cultura dello Scarto>>",
+          "content": "La sua testimonianza si lega al principio dell'ecologia integrale: considerare l'ambiente e gli esseri umani come un tutt'uno significa comprendere che abbandonare il territorio all'inquinamento equivale a scartare e sacrificare la vita delle persone. Affrontare la propria malattia con coraggio ha trasformato il suo impegno in un messaggio di speranza, dignità e responsabilità collettiva"
+          
+        }
+      ]
+    }
+  ]
+}
