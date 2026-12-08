@@ -2,7 +2,7 @@
 {
   "routes": [
     {
-      "id": "planet-health",
+      "id": "diritto",
       "category": "Alfabetizzazione Civica-Scientifica",
       "title": "Diritto alla salute",
       "description": "Un itinerario per comprendere come la salute mondiale viene tutelata attraverso le leggi",
@@ -25,6 +25,19 @@
         {
           "cityId": "newyork",
           "focus": "Analiziamo New York per capire l'Organizzazione delle Nazioni Unite",
+          "question": "Come si esprimono le leggi italiane sulla questione??"
+        }
+      ]
+    }
+    {
+      "id": "planet-health",
+      "category": "Alfabetizzazione Civica-Scientifica",
+      "title": "Dall'Inquinamento alla Salute: Quando l'Ambiente ci Ammala",
+      "description": "L'itinerario tocca i punti nevralgici della denuncia civica e scientifica dagli studi epidemiologici sui territori colpiti dagli ecocrimini",
+      "steps": [
+         {
+          "cityId": "fuochi",
+          "focus": "Analiziamo la terra dei fuochi per capire i danni alla salute della popolazione locale",
           "question": "Come si esprimono le leggi italiane sulla questione??"
         }
       ]
