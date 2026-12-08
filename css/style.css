@@ -184,6 +184,9 @@ a { color: inherit; text-decoration: none; }
   margin-top: auto; padding-top: 8px; color: var(--green); font-size: 8px;
   font-weight: 900; letter-spacing: .09em;
 }
+.route-guidance-description {
+  white-space: pre-line;
+}
 
 /* EXPLORATION AREA */
 .exploration { padding: 48px 0 65px; }
