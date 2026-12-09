@@ -21,8 +21,8 @@
     "cities/pechino.json",
     "cities/melbourne.json",
     "cities/san-paolo.json",
-    "cities/universita-calabria",
-    "cities/brindisi-taranto"
+    "cities/universita-calabria.json",
+    "cities/brindisi-taranto.json"
   ],
   "routes": [],
   "subjects": "subjects.json"
