@@ -20,7 +20,9 @@
     "cities/shanghai.json",
     "cities/pechino.json",
     "cities/melbourne.json",
-    "cities/san-paolo.json"
+    "cities/san-paolo.json",
+    "cities/universita-calabria",
+    "cities/brindisi-taranto"
   ],
   "routes": [],
   "subjects": "subjects.json"
