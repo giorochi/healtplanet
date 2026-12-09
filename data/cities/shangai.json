@@ -1,0 +1,99 @@
+  {
+    "id": "shanghai",
+    "name": "Shanghai",
+    "country": "Cina",
+    "coordinates": {
+      "latitude": 31.2304,
+      "longitude": 121.4737
+    },
+    "description": "Shanghai è una delle città più grandi e industrializzate della Cina. Il traffico, le industrie e lo sviluppo urbano rendono importante lo studio dell'inquinamento atmosferico e dei suoi effetti sulla salute respiratoria.",
+    "topics": [
+      "Inquinamento atmosferico",
+      "Salute respiratoria",
+      "Polveri sottili PM10 e PM2.5",
+      "Tutela dell'ambiente"
+    ],
+    "sections": [
+      {
+        "id": "scienze",
+        "title": "Scienze: L'inquinamento atmosferico e la salute respiratoria",
+        "description": "Studio delle sostanze inquinanti presenti nell'aria e delle loro conseguenze sull'organismo umano.",
+        "blocks": [
+          {
+            "type": "text",
+            "title": "Le polveri sottili (PM10 e PM2.5)",
+            "content": "Le polveri sottili sono particelle molto piccole presenti nell'aria. Le PM10 hanno un diametro uguale o inferiore a 10 micrometri, mentre le PM2.5 hanno un diametro uguale o inferiore a 2,5 micrometri. Queste ultime possono raggiungere le parti più profonde dei polmoni. Sono prodotte soprattutto dal traffico, dalle industrie e dalla combustione dei carburanti.",
+            "subjects": [
+              "biology",
+              "chemistry",
+              "health-education"
+            ]
+          },
+          {
+            "type": "text",
+            "title": "Gli effetti sulla salute",
+            "content": "L'esposizione prolungata alle polveri sottili può aumentare il rischio di malattie respiratorie e cardiovascolari. Può provocare irritazioni, peggioramento dell'asma, bronchiti e riduzione della funzionalità polmonare. I bambini e gli anziani sono particolarmente vulnerabili.",
+            "subjects": [
+              "biology",
+              "health-education"
+            ]
+          },
+          {
+            "type": "image",
+            "title": "Inquinamento atmosferico a Shanghai",
+            "image": "https://esempio.it/shanghai-inquinamento.jpg",
+            "imageAlt": "Veduta urbana di Shanghai con edifici e inquinamento atmosferico",
+            "subjects": [
+              "geography",
+              "environment"
+            ]
+          },
+          {
+            "type": "text",
+            "title": "La situazione di Shanghai",
+            "content": "Shanghai monitora regolarmente la qualità dell'aria attraverso centraline ambientali. La città promuove interventi per ridurre le emissioni e migliorare la qualità dell'ambiente urbano.",
+            "subjects": [
+              "geography",
+              "environment",
+              "health-education"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "educazione-civica",
+        "title": "Educazione Civica: Il diritto a respirare aria pulita",
+        "description": "L'importanza della prevenzione dell'inquinamento e della responsabilità di istituzioni, industrie e cittadini.",
+        "blocks": [
+          {
+            "type": "text",
+            "title": "La responsabilità delle industrie e dei cittadini",
+            "content": "Le industrie devono rispettare i limiti sulle emissioni e utilizzare tecnologie meno inquinanti. I cittadini possono contribuire utilizzando i mezzi pubblici, andando a piedi o in bicicletta e riducendo gli sprechi energetici.",
+            "subjects": [
+              "civic-education",
+              "environment"
+            ]
+          },
+          {
+            "type": "text",
+            "title": "Il monitoraggio e la prevenzione",
+            "content": "Le amministrazioni pubbliche devono controllare la qualità dell'aria, informare la popolazione e adottare misure per ridurre l'inquinamento. È importante anche creare aree verdi e promuovere una mobilità sostenibile.",
+            "subjects": [
+              "civic-education",
+              "health-education",
+              "geography"
+            ]
+          },
+          {
+            "type": "text",
+            "title": "Il collegamento con la Costituzione",
+            "content": "L'articolo 32 tutela la salute come diritto fondamentale dell'individuo e interesse della collettività. L'articolo 9 protegge l'ambiente, la biodiversità e gli ecosistemi. L'articolo 41 stabilisce che l'attività economica non può arrecare danno alla salute e all'ambiente.",
+            "subjects": [
+              "civic-education",
+              "law"
+            ]
+          }
+        ]
+      }
+    ]
+  },
