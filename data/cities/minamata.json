@@ -77,30 +77,24 @@
     
         {
           "type": "text",
-          "content": "Il bioaccumulo è il processo attraverso il quale una sostanza inquinante entra in un organismo e si accumula progressivamente nei suoi tessuti, perché viene assorbita più velocemente di quanto venga eliminata.
-"
+          "content": "Il bioaccumulo è il processo attraverso il quale una sostanza inquinante entra in un organismo e si accumula progressivamente nei suoi tessuti, perché viene assorbita più velocemente di quanto venga eliminata."
           
         },
         {
           "type": "text",
           "title": "Ecologia Integrale e Lotta alla <<Cultura dello Scarto>>",
-          "content": "Per esempio, un pesce può assorbire mercurio attraverso l'acqua e attraverso il cibo di cui si nutre.
-Con il passare del tempo, la sostanza può accumularsi nel suo organismo.
-"
+          "content": "Per esempio, un pesce può assorbire mercurio attraverso l'acqua e attraverso il cibo di cui si nutre. Con il passare del tempo, la sostanza può accumularsi nel suo organismo."
           
         },
         {
       "id": "etica",
-      "title": "La biomagnificazione
-  ",
+      "title": "La biomagnificazione",
        "description": "La biomagnificazione è un fenomeno diverso, ma collegato al bioaccumulo.",
       "blocks": [
     
         {
           "type": "text",
-          "content": "Consiste nell'aumento della concentrazione di una sostanza tossica man mano che si sale nei livelli della catena alimentare.
-
-"
+          "content": "Consiste nell'aumento della concentrazione di una sostanza tossica man mano che si sale nei livelli della catena alimentare."
           
         }
       ]
