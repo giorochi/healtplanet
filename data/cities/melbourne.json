@@ -1,0 +1,99 @@
+{
+  "id": "melbourne",
+  "name": "Melbourne",
+  "country": "Australia",
+  "coordinates": {
+    "latitude": -37.8136,
+    "longitude": 144.9631
+  },
+  "description": "Melbourne è una delle città più importanti dell'Australia. Rappresenta un esempio significativo per studiare il rapporto tra cambiamenti climatici, salute pubblica e prevenzione dei rischi ambientali.",
+  "topics": [
+    "Cambiamenti climatici",
+    "Salute pubblica",
+    "Effetto serra",
+    "Prevenzione ambientale"
+  ],
+  "sections": [
+    {
+      "id": "scienze",
+      "title": "Scienze: I cambiamenti climatici e la salute umana",
+      "description": "Studio dei cambiamenti climatici e delle loro conseguenze sulla salute delle persone.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "L'effetto serra",
+          "content": "L'effetto serra è un fenomeno naturale che permette alla Terra di mantenere una temperatura adatta alla vita. L'aumento della concentrazione di gas serra, come anidride carbonica e metano, intensifica questo fenomeno e provoca il riscaldamento globale.",
+          "subjects": [
+            "chemistry",
+            "geography",
+            "environment"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Gli effetti dei cambiamenti climatici sulla salute",
+          "content": "L'aumento delle temperature e gli eventi meteorologici estremi possono avere conseguenze sulla salute umana. Le ondate di calore possono provocare disidratazione, gli incendi producono fumo e sostanze inquinanti, mentre le alluvioni possono contaminare le risorse idriche.",
+          "subjects": [
+            "biology",
+            "health-education",
+            "geography"
+          ]
+        },
+        {
+          "type": "image",
+          "title": "Cambiamenti climatici in Australia",
+          "image": "https://esempio.it/melbourne-clima.jpg",
+          "imageAlt": "Paesaggio australiano interessato dagli effetti dei cambiamenti climatici",
+          "subjects": [
+            "geography",
+            "environment"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "La situazione di Melbourne",
+          "content": "Lo Stato australiano di Victoria, in cui si trova Melbourne, ha sviluppato programmi di sanità pubblica per affrontare gli effetti dei cambiamenti climatici. Le ondate di calore, gli incendi e il peggioramento della qualità dell'aria sono considerati importanti problemi di salute pubblica.",
+          "subjects": [
+            "geography",
+            "health-education",
+            "environment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "educazione-civica",
+      "title": "Educazione Civica: La tutela della salute di fronte ai cambiamenti climatici",
+      "description": "L'importanza delle politiche ambientali e della prevenzione per proteggere le persone dai rischi climatici.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "La prevenzione dei rischi",
+          "content": "Le amministrazioni pubbliche devono organizzare piani di prevenzione per proteggere la popolazione durante le ondate di calore, gli incendi e gli eventi meteorologici estremi. È importante informare soprattutto le persone più vulnerabili.",
+          "subjects": [
+            "civic-education",
+            "health-education"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "La responsabilità ambientale",
+          "content": "I governi devono promuovere politiche per ridurre le emissioni di gas serra e favorire l'utilizzo di energie rinnovabili. Anche i cittadini possono contribuire utilizzando i mezzi pubblici, riducendo gli sprechi energetici e rispettando l'ambiente.",
+          "subjects": [
+            "civic-education",
+            "environment"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Il collegamento con la Costituzione",
+          "content": "L'articolo 9 tutela l'ambiente, la biodiversità e gli ecosistemi, anche nell'interesse delle future generazioni. L'articolo 32 riconosce la salute come diritto fondamentale. L'articolo 41 stabilisce che l'attività economica non può danneggiare la salute e l'ambiente.",
+          "subjects": [
+            "civic-education",
+            "law"
+          ]
+        }
+      ]
+    }
+  ]
+}

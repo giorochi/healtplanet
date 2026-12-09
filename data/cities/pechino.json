@@ -1,0 +1,107 @@
+{
+  "id": "pechino",
+  "name": "Pechino",
+  "country": "Cina",
+  "coordinates": {
+    "latitude": 39.9042,
+    "longitude": 116.4074
+  },
+  "description": "Pechino è la capitale della Cina e una metropoli caratterizzata da una forte urbanizzazione. Ha affrontato importanti problemi legati allo smog e all'inquinamento atmosferico, sviluppando programmi per migliorare la qualità dell'aria.",
+  "topics": [
+    "Smog",
+    "Particolato atmosferico",
+    "Prevenzione",
+    "Salute pubblica"
+  ],
+  "sections": [
+    {
+      "id": "scienze",
+      "title": "Scienze: Lo smog e il particolato atmosferico",
+      "description": "Approfondimento sull'inquinamento atmosferico e sugli effetti delle particelle inquinanti sull'organismo.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Che cos'è lo smog",
+          "content": "Lo smog è una forma di inquinamento atmosferico causata dalla presenza e dall'accumulo di sostanze inquinanti nell'aria. È particolarmente presente nelle aree urbane dove si concentrano traffico, industrie e attività produttive.",
+          "subjects": [
+            "chemistry",
+            "geography",
+            "environment"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Il particolato atmosferico",
+          "content": "Il particolato atmosferico è formato da particelle solide e liquide sospese nell'aria. Le PM10 hanno un diametro inferiore o uguale a 10 micrometri, mentre le PM2.5 hanno un diametro inferiore o uguale a 2,5 micrometri. Possono essere prodotte dalla combustione dei carburanti, dalle attività industriali e dal traffico stradale.",
+          "subjects": [
+            "chemistry",
+            "biology"
+          ]
+        },
+        {
+          "type": "image",
+          "title": "Smog a Pechino",
+          "image": "https://esempio.it/pechino-smog.jpg",
+          "imageAlt": "Panorama di Pechino con foschia e inquinamento atmosferico",
+          "subjects": [
+            "geography",
+            "environment"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Gli effetti dello smog sulla salute",
+          "content": "L'esposizione allo smog può causare irritazione agli occhi e alle vie respiratorie, peggiorare l'asma e aumentare il rischio di malattie cardiovascolari e polmonari. Le particelle più piccole possono penetrare in profondità nei polmoni.",
+          "subjects": [
+            "biology",
+            "health-education"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "La situazione di Pechino",
+          "content": "Pechino ha affrontato per molti anni gravi problemi di inquinamento atmosferico. Sono stati introdotti interventi per ridurre le emissioni industriali, migliorare i trasporti pubblici e controllare la qualità dell'aria.",
+          "subjects": [
+            "geography",
+            "environment",
+            "health-education"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "educazione-civica",
+      "title": "Educazione Civica: La prevenzione dell'inquinamento",
+      "description": "Il ruolo delle istituzioni e dei cittadini nella protezione della salute collettiva.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Le politiche ambientali",
+          "content": "Le amministrazioni pubbliche possono introdurre controlli sulle emissioni industriali, incentivare l'utilizzo dei mezzi pubblici e promuovere fonti energetiche meno inquinanti. Anche la creazione di spazi verdi contribuisce a migliorare gli ambienti urbani.",
+          "subjects": [
+            "civic-education",
+            "environment"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Il diritto all'informazione",
+          "content": "I cittadini devono poter conoscere i livelli di inquinamento della propria città attraverso sistemi di monitoraggio e comunicazioni pubbliche. Le informazioni permettono di adottare comportamenti consapevoli durante le giornate con una qualità dell'aria particolarmente scarsa.",
+          "subjects": [
+            "civic-education",
+            "health-education"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Il collegamento con la Costituzione",
+          "content": "L'articolo 32 riconosce la salute come diritto fondamentale dell'individuo e interesse della collettività. L'articolo 9 tutela l'ambiente e gli ecosistemi. L'articolo 41 stabilisce che l'attività economica deve rispettare la salute, la sicurezza e l'ambiente.",
+          "subjects": [
+            "civic-education",
+            "law"
+          ]
+        }
+      ]
+    }
+  ]
+}

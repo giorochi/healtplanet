@@ -1,0 +1,99 @@
+{
+  "id": "san-paolo",
+  "name": "San Paolo",
+  "country": "Brasile",
+  "coordinates": {
+    "latitude": -23.5505,
+    "longitude": -46.6333
+  },
+  "description": "San Paolo è una delle metropoli più grandi del Sud America. Il traffico automobilistico, le attività industriali e l'elevata densità abitativa rendono importante lo studio del rapporto tra inquinamento urbano, salute respiratoria e disuguaglianze ambientali.",
+  "topics": [
+    "Inquinamento urbano",
+    "Salute respiratoria",
+    "Disuguaglianze ambientali",
+    "Qualità dell'aria"
+  ],
+  "sections": [
+    {
+      "id": "scienze",
+      "title": "Scienze: L'inquinamento urbano e le malattie respiratorie",
+      "description": "Approfondimento sulle principali sostanze inquinanti presenti nelle metropoli e sui loro effetti sull'apparato respiratorio.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Le principali sostanze inquinanti",
+          "content": "Tra le principali sostanze inquinanti presenti nelle città troviamo PM10 e PM2.5, particelle sottili che possono penetrare nelle vie respiratorie; biossido di azoto, prodotto soprattutto dalla combustione dei carburanti; ozono troposferico, che si forma attraverso reazioni chimiche in presenza della luce solare; e monossido di carbonio, prodotto dalla combustione incompleta.",
+          "subjects": [
+            "chemistry",
+            "biology",
+            "environment"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Gli effetti sulla salute respiratoria",
+          "content": "L'esposizione agli inquinanti atmosferici può provocare irritazione delle vie respiratorie, peggioramento dell'asma, bronchiti e altre patologie polmonari. I bambini e gli anziani sono particolarmente vulnerabili agli effetti dell'inquinamento.",
+          "subjects": [
+            "biology",
+            "health-education"
+          ]
+        },
+        {
+          "type": "image",
+          "title": "Inquinamento urbano a San Paolo",
+          "image": "https://esempio.it/san-paolo-inquinamento.jpg",
+          "imageAlt": "Panorama della città di San Paolo con traffico e edifici urbani",
+          "subjects": [
+            "geography",
+            "environment"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "La ricerca scientifica a San Paolo",
+          "content": "Le università e i centri di ricerca di San Paolo studiano il rapporto tra inquinamento atmosferico e salute pubblica. Alcune ricerche hanno analizzato l'associazione tra l'esposizione alle polveri sottili e l'aumento dei ricoveri ospedalieri per problemi respiratori.",
+          "subjects": [
+            "biology",
+            "health-education",
+            "geography"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "educazione-civica",
+      "title": "Educazione Civica: La giustizia ambientale e il diritto alla salute",
+      "description": "Il rapporto tra disuguaglianze ambientali, responsabilità collettiva e tutela dei diritti.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Le disuguaglianze ambientali",
+          "content": "Le disuguaglianze ambientali si verificano quando alcune fasce della popolazione sono maggiormente esposte ai rischi ambientali e hanno meno possibilità di proteggersi. Le persone che vivono vicino alle strade trafficate o alle aree industriali possono essere più esposte agli inquinanti.",
+          "subjects": [
+            "civic-education",
+            "geography",
+            "health-education"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Le possibili soluzioni",
+          "content": "Per ridurre l'inquinamento urbano è necessario potenziare il trasporto pubblico, incentivare l'utilizzo delle biciclette, ridurre le emissioni delle industrie e dei veicoli, aumentare le aree verdi e monitorare costantemente la qualità dell'aria.",
+          "subjects": [
+            "civic-education",
+            "environment"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Il collegamento con la Costituzione",
+          "content": "L'articolo 32 tutela la salute come diritto fondamentale. L'articolo 9 protegge l'ambiente e gli ecosistemi. L'articolo 3 riconosce il principio di uguaglianza e l'articolo 41 stabilisce che l'attività economica non può arrecare danno alla salute e all'ambiente.",
+          "subjects": [
+            "civic-education",
+            "law"
+          ]
+        }
+      ]
+    }
+  ]
+}
