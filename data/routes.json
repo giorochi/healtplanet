@@ -14,18 +14,18 @@
         },
         {
           "cityId": "bruxelles",
-          "focus": "Analiziamo Bruxelles per capire i regolamenti europei",
-          "question": "Come si esprimono le leggi italiane sulla questione??"
+          "focus": "Politiche ambientali comuni europee (Art. 191 TFUE), principio di precauzione, principio «chi inquina paga» e riduzione dei rifiuti tramite la Direttiva UE 2019/904 sulla plastica monouso. ",
+          "question": "Come interviene l'Europa per prevenire i danni prima che diventino irreversibili? "
         },
         {
           "cityId": "ginevra",
-          "focus": "Analiziamo Ginevra per capire l'Organizzazione Mondiale della Sanità",
-          "question": "Come si esprimono le leggi italiane sulla questione??"
+          "focus": "Coordinamento della salute pubblica globale, prevenzione sanitaria, ricerca scientifica e lotta alle malattie legate al degrado ambientale da parte dell'Organizzazione Mondiale della Sanità. ",
+          "question": "Perché la tutela ambientale è considerata una strategia di prevenzione sanitaria mondiale? "
         },
         {
           "cityId": "newyork",
-          "focus": "Analiziamo New York per capire l'Organizzazione delle Nazioni Unite",
-          "question": "Come si esprimono le leggi italiane sulla questione??"
+          "focus": "Difesa dei diritti umani universali (Art. 25 della Dichiarazione del 1948), obiettivi di sviluppo sostenibile dell'Agenda 2030 e riconoscimento dell'ambiente pulito e sano come diritto umano (2022). ",
+          "question": " Quali impegni internazionali vincolano gli Stati a garantire un futuro sano alle persone? "
         }
       ]
     },
@@ -37,10 +37,77 @@
       "steps": [
          {
           "cityId": "fuochi",
-          "focus": "Analiziamo la terra dei fuochi per capire i danni alla salute della popolazione locale",
-          "question": "Come si esprimono le leggi italiane sulla questione??"
+          "focus": "Emergenze ambientali e sanitarie italiane legate allo smaltimento illegale di rifiuti e roghi tossici (Campania) e alle emissioni industriali siderurgiche (Puglia), monitorate tramite studi epidemiologici come il progetto SENTIERI e raccontate dal giornalismo d'inchiesta. ",
+          "question": " Che cosa accade quando lo sviluppo industriale o i rifiuti illegali entrano in conflitto con la salute pubblica? "
+        },
+        {
+          "cityId": "taranto",
+          "focus": "Emergenze ambientali e sanitarie italiane legate allo smaltimento illegale di rifiuti e roghi tossici (Campania) e alle emissioni industriali siderurgiche (Puglia), monitorate tramite studi epidemiologici come il progetto SENTIERI e raccontate dal giornalismo d'inchiesta. ",
+          "question": " Che cosa accade quando lo sviluppo industriale o i rifiuti illegali entrano in conflitto con la salute pubblica? "
+        },
+        {
+          "cityId": "minamata",
+          "focus": "Contaminazione degli ecosistemi acquatici e della catena alimentare, dalla tragedia storica del metilmercurio a Minamata all'attuale accumulo di microplastiche e nanoplastiche nella Great Pacific Garbage Patch. ",
+          "question": " In che modo gli inquinanti scaricati in mare riescono a tornare fino all'essere umano? "
+        },
+        {
+          "cityId": "oceano",
+          "focus": "Contaminazione degli ecosistemi acquatici e della catena alimentare, dalla tragedia storica del metilmercurio a Minamata all'attuale accumulo di microplastiche e nanoplastiche nella Great Pacific Garbage Patch. ",
+          "question": " In che modo gli inquinanti scaricati in mare riescono a tornare fino all'essere umano? "
+        },
+        {
+          "cityId": "shanghai",
+          "focus": " Monitoraggio dell'inquinamento atmosferico nelle grandi metropoli industrializzate, studio delle polveri sottili (PM10 e PM2.5) e dei gas di combustione, e adozione di politiche urbane per la qualità dell'aria. ",
+          "question": "Quali effetti produce lo smog delle metropoli sul nostro apparato respiratorio? "
+        },
+        {
+          "cityId": "pechino",
+          "focus": " Monitoraggio dell'inquinamento atmosferico nelle grandi metropoli industrializzate, studio delle polveri sottili (PM10 e PM2.5) e dei gas di combustione, e adozione di politiche urbane per la qualità dell'aria. ",
+          "question": "Quali effetti produce lo smog delle metropoli sul nostro apparato respiratorio? "
+        },
+        {
+          "cityId": "pechino",
+          "focus": " Impatto sanitario dei cambiamenti climatici, tutela della biodiversità e del <<polmone verde>> amazzonico contro la deforestazione, e piani di prevenzione pubblica contro eventi meteorologici estremi. ",
+          "question": "Come incidono il riscaldamento globale e la deforestazione sulla salute quotidiana delle persone? "
+        }  
+    },
+     {
+      "id": "tech",
+      "category": "Alfabetizzazione Civica-Scientifica",
+      "title": "Scienza, tecnologia e benessere ",
+      "description": "L'itinerario tocca i punti nevralgici della denuncia civica e scientifica dagli studi epidemiologici sui territori colpiti dagli ecocrimini",
+      "steps": [
+         {
+          "cityId": "pisa",
+          "focus": " Ricerca scientifica su polimeri, biomateriali biocompatibili e biodegradabili per la medicina (CNR di Napoli e BIOlab di Pisa), prevenzione dei rischi da interferenti endocrini (BPA, ftalati) e sviluppo dell'economia circolare. ",
+          "question": "Come può la chimica dei materiali rendere più sicure sia le cure mediche sia la tutela dell'ambiente? "
+        },
+        {
+          "cityId": "pisa",
+          "focus": " Ricerca farmacologica sugli agonisti del recettore GLP-1 (come la semaglutide per diabete di tipo 2 e studi sul glaucoma), appropriatezza terapeutica e applicazione della fisica dei fluidi alla pressione oculare. ",
+          "question": "In che modo la farmacologia moderna e le leggi della fisica aiutano a proteggere il corpo umano? "
+        },
+        {
+          "cityId": "seul",
+          "focus": " Studio delle onde elettromagnetiche non ionizzanti nelle reti Wi-Fi, 5G e dispositivi medici indossabili (Seul), e analisi delle onde meccaniche sonore (Hz e dB) e dell'inquinamento acustico urbano (Londra). ",
+          "question": "Qual è la differenza tra i segnali invisibili dei nostri dispositivi digitali e il rumore che danneggia l'udito? "
+        },
+        {
+          "cityId": "londra ",
+          "focus": " Studio delle onde elettromagnetiche non ionizzanti nelle reti Wi-Fi, 5G e dispositivi medici indossabili (Seul), e analisi delle onde meccaniche sonore (Hz e dB) e dell'inquinamento acustico urbano (Londra). ",
+          "question": "Qual è la differenza tra i segnali invisibili dei nostri dispositivi digitali e il rumore che danneggia l'udito? "
+        },
+                {
+          "cityId": "basilea",
+          "focus": "  Cronobiologia, effetti della luce blu sulla produzione di melatonina e sui ritmi circadiani (Università di Basilea), etica dell'innovazione digitale e promozione di una corretta igiene digitale.",
+          "question": "Come possiamo convivere con smartphone e tecnologie avanzate senza compromettere il nostro sonno e la nostra attenzione? "
+        },
+          {
+          "cityId": "silicon",
+          "focus": "  Cronobiologia, effetti della luce blu sulla produzione di melatonina e sui ritmi circadiani (Università di Basilea), etica dell'innovazione digitale e promozione di una corretta igiene digitale.",
+          "question": "Come possiamo convivere con smartphone e tecnologie avanzate senza compromettere il nostro sonno e la nostra attenzione? "
         }
-      ]
+        
     }
   ]
 }
