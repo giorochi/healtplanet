@@ -1,3 +1,4 @@
+
 let viewer;
 const markers = new Map();
 const routeMarkers = new Map();
@@ -57,6 +58,7 @@ export function initializeGlobe() {
   viewer.screenSpaceEventHandler.setInputAction(
     event => {
       const picked = scene.pick(event.position);
+
       if (Cesium.defined(picked) && picked.id?.cityId) {
         window.dispatchEvent(new CustomEvent("citySelected", {
           detail: picked.id.cityId
@@ -80,8 +82,7 @@ export function addCityMarker(city) {
       pixelSize: 11,
       color: Cesium.Color.fromCssColorString("#49e3c1"),
       outlineColor: Cesium.Color.WHITE,
-      outlineWidth: 2,
-      disableDepthTestDistance: Number.POSITIVE_INFINITY
+      outlineWidth: 2
     }
   });
 
@@ -125,8 +126,7 @@ export function showRouteMarker(stop) {
       pixelSize: 15,
       color: Cesium.Color.fromCssColorString("#ffd166"),
       outlineColor: Cesium.Color.WHITE,
-      outlineWidth: 3,
-      disableDepthTestDistance: Number.POSITIVE_INFINITY
+      outlineWidth: 3
     },
     label: {
       text: stop.name,
