@@ -61,7 +61,12 @@
             "health-education",
             "geography"
           ]
-        }
+          
+        },
+        {"type":"image",
+          "image":"https://cdn.phototourl.com/anon/2026-12-09-2b39e9ab-4255-4950-a84f-a214ea138712.jpg"},
+        {"type":"image",
+          "image":"https://cdn.phototourl.com/anon/2026-12-09-dd7452bd-3808-41e8-9f09-00f1a28098ef.jpg"},
       ]
     }
   ]
