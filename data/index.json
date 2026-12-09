@@ -22,7 +22,11 @@
     "cities/melbourne.json",
     "cities/san-paolo.json",
     "cities/universita-calabria.json",
-    "cities/brindisi-taranto.json"
+    "cities/brindisi-taranto.json",
+    "cities/copenaghen.json",
+    "cities/pisa.json",
+    "cities/silicon-valley.json",
+    "cities/basilea.json",
   ],
   "routes": [],
   "subjects": "subjects.json"
