@@ -1,0 +1,58 @@
+{
+  "id": "silicon-valley",
+  "name": "Silicon Valley",
+  "country": "Stati Uniti",
+  "coordinates": {
+    "latitude": 37.3875,
+    "longitude": -122.0575
+  },
+  "description": "Distretto tecnologico globale nella baia di San Francisco, epicentro della rivoluzione digitale, dell'intelligenza artificiale e delle sfide etiche e ambientali legate ai dati.",
+  "topics": [
+    "etica digitale e cittadinanza algoritmica",
+    "impronta ecologica delle tecnologie e salute digitale"
+  ],
+  "sections": [
+    {
+      "id": "etica-digitale-silicon-valley",
+      "title": "Intelligenza Artificiale, Dati e Cittadinanza Digitale",
+      "description": "L'impatto sociale e cognitivo delle piattaforme tecnologiche sviluppate tra Stanford, Palo Alto e Mountain View.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Trasparenza degli algoritmi e tutela della privacy",
+          "content": "Le tecnologie nate nella Silicon Valley influenzano l'accesso all'informazione, la diagnostica medica e la vita democratica. L'educazione civico-scientifica analizza il funzionamento degli algoritmi, i rischi legati ai pregiudizi nei dati e l'importanza di proteggere i dati personali e biometrici.",
+          "subjects": [
+            "computer-science",
+            "civic-education"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Neurobiologia dell'attenzione e benessere digitale",
+          "content": "L'uso intensivo di interfacce digitali stimola i circuiti cerebrali della dopamina, incidendo sul sonno, sulla concentrazione e sulla salute mentale soprattutto tra i giovani. Comprendere questi meccanismi biologici aiuta a sviluppare un uso consapevole e critico degli strumenti digitali.",
+          "subjects": [
+            "biology",
+            "civic-education"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sostenibilita-tech-silicon-valley",
+      "title": "Semiconduttori, Data Center e Impatto Ambientale",
+      "description": "Il costo energetico ed estrattivo della transizione digitale e la tutela dell'ecosistema della baia.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Consumo energetico, terre rare e bonifiche industriali",
+          "content": "La produzione di microchip e l'addestramento dei modelli di intelligenza artificiale richiedono grandi quantità di energia elettrica, acqua per il raffreddamento e minerali rari. Inoltre, la storia industriale dell'area ha lasciato siti contaminati da solventi chimici ora sottoposti a bonifica, rendendo centrale il tema dell'economia circolare dei rifiuti elettronici.",
+          "subjects": [
+            "chemistry",
+            "geography",
+            "civic-education"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "copenaghen",
+  "name": "Copenaghen",
+  "country": "Danimarca",
+  "coordinates": {
+    "latitude": 55.6761,
+    "longitude": 12.5683
+  },
+  "description": "Capitale pioniera della transizione ecologica, della mobilità dolce e dell'adattamento climatico urbano orientato al benessere psicofisico dei cittadini.",
+  "topics": [
+    "transizione energetica e decarbonizzazione",
+    "urbanistica sostenibile e salute urbana"
+  ],
+  "sections": [
+    {
+      "id": "energia-clima-copenaghen",
+      "title": "Verso la Neutralità Carbonica e l'Economia Circolare",
+      "description": "Tecnologie pulite e infrastrutture urbane progettate per azzerare le emissioni climalteranti.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Teleriscaldamento e termovalorizzazione integrata",
+          "content": "Copenaghen alimenta quasi tutta la rete di riscaldamento urbano tramite centrali ad alta efficienza, biomasse ed energia eolica offshore. Impianti iconici come CopenHill trasformano i rifiuti non riciclabili in energia pulita riducendo le emissioni di ossidi di azoto e zolfo, integrando al contempo spazi ricreativi per la comunità.",
+          "subjects": [
+            "chemistry",
+            "physics",
+            "geography"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Gestione delle acque piovane e resilienza climatica",
+          "content": "Per contrastare gli eventi meteorologici estremi, la città ha riprogettato piazze e parchi come bacini di assorbimento naturale. Questa pianificazione geografica e idraulica evita l'allagamento delle fognature e mantiene pulite le acque del porto, oggi completamente balneabili.",
+          "subjects": [
+            "geography",
+            "biology",
+            "civic-education"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mobilita-salute-copenaghen",
+      "title": "La Città a Misura di Bicicletta",
+      "description": "Come la progettazione urbana favorisce l'attività fisica quotidiana e riduce l'inquinamento.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Prevenzione cardiovascolare attraverso la mobilità attiva",
+          "content": "Oltre il 60% degli spostamenti casa-scuola e casa-lavoro avviene in bicicletta su piste ciclabili protette. Questa scelta collettiva abbatte l'inquinamento acustico e atmosferico, migliora la salute cardiovascolare e respiratoria dei cittadini e riduce i costi sanitari pubblici.",
+          "subjects": [
+            "biology",
+            "civic-education"
+          ]
+        }
+      ]
+    }
+  ]
+}

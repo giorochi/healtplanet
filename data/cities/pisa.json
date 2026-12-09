@@ -1,0 +1,60 @@
+{
+  "id": "pisa",
+  "name": "Pisa",
+  "country": "Italia",
+  "coordinates": {
+    "latitude": 43.7228,
+    "longitude": 10.4017
+  },
+  "description": "Città universitaria toscana dove la ricerca biomedica, la tutela della biodiversità costiera e l'innovazione idraulica si intrecciano con la cittadinanza attiva e la prevenzione sanitaria.",
+  "topics": [
+    "ricerca biomedica e prevenzione",
+    "tutela idrogeologica e biodiversità"
+  ],
+  "sections": [
+    {
+      "id": "salute-ricerca-pisa",
+      "title": "Eccellenza Biomedica e Salute Pubblica",
+      "description": "Il contributo degli istituti di ricerca pisani alla medicina preventiva e alla consapevolezza sanitaria.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Dalla ricerca genetica alla prevenzione quotidiana",
+          "content": "Pisa ospita poli d'eccellenza come il CNR, la Scuola Normale Superiore e la Scuola Superiore Sant'Anna. Qui la ricerca su malattie cardiovascolari, oncologia e robotica medica si traduce in campagne di screening e stili di vita sani per la popolazione, dimostrando come il progresso scientifico sia un bene comune che richiede partecipazione civica.",
+          "subjects": [
+            "biology",
+            "chemistry",
+            "civic-education"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Monitoraggio ambientale e qualità dell'aria",
+          "content": "Attraverso reti di sensori urbani e studi epidemiologici, gli enti locali e i ricercatori analizzano l'impatto del particolato atmosferico sulla salute respiratoria, promuovendo la mobilità ciclabile e le zone a traffico limitato per ridurre le emissioni.",
+          "subjects": [
+            "chemistry",
+            "geography",
+            "civic-education"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ambiente-territorio-pisa",
+      "title": "Gestione delle Acque e Parco di Migliarino",
+      "description": "L'equilibrio tra l'ecosistema del fiume Arno, il litorale e l'insediamento urbano.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Tutela della biodiversità e difesa del suolo",
+          "content": "Il Parco Regionale Migliarino, San Rossore, Massaciuccoli rappresenta un laboratorio naturale fondamentale per studiare l'erosione costiera e la conservazione delle zone umide. Educare i cittadini al rispetto di queste aree protegge gli habitat naturali e mitiga i rischi idrogeologici legati ai cambiamenti climatici.",
+          "subjects": [
+            "biology",
+            "geography",
+            "civic-education"
+          ]
+        }
+      ]
+    }
+  ]
+}

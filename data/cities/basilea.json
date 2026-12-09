@@ -1,0 +1,59 @@
+{
+  "id": "basilea",
+  "name": "Basilea",
+  "country": "Svizzera",
+  "coordinates": {
+    "latitude": 47.5596,
+    "longitude": 7.5886
+  },
+  "description": "Polo europeo delle scienze della vita lungo il fiume Reno, esempio di rinascita ecologica dopo un grave disastro industriale e modello di chimica verde e bioetica.",
+  "topics": [
+    "chimica sostenibile e bioetica",
+    "tutela delle risorse idriche transfrontaliere"
+  ],
+  "sections": [
+    {
+      "id": "reno-chimica-verde",
+      "title": "Dal Disastro di Schweizerhalle alla Chimica Sostenibile",
+      "description": "Come la memoria storica di un incidente ambientale ha trasformato le norme di sicurezza e la responsabilità scientifica.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Sicurezza chimica e prevenzione dei rischi",
+          "content": "Nel 1986 un incendio nello stabilimento chimico Sandoz causò un grave sversamento di sostanze tossiche nel Reno. Da quella crisi è nata una severa legislazione ambientale svizzera ed europea: oggi le industrie farmaceutiche di Basilea investono nella chimica verde per ridurre i solventi inquinanti e garantire la sicurezza dei lavoratori e dei cittadini.",
+          "subjects": [
+            "chemistry",
+            "geography",
+            "civic-education"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Monitoraggio biologico del fiume Reno",
+          "content": "Grazie a stazioni di analisi chimico-fisica e biologica attive 24 ore su 24 lungo il corso del Reno, la qualità dell'acqua è tornata a livelli eccellenti, permettendo la balneazione urbana e il ritorno della fauna ittica come il salmone.",
+          "subjects": [
+            "biology",
+            "chemistry",
+            "civic-education"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "farmaceutica-bioetica-basilea",
+      "title": "Scienze della Vita e Accesso alle Cure",
+      "description": "Il ruolo delle biotecnologie tra innovazione terapeutica e responsabilità sociale.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Biotecnologie e diritto alla salute",
+          "content": "Basilea è sede di alcune delle principali aziende farmaceutiche mondiali. Lo sviluppo di terapie mirate e vaccini solleva importanti questioni di educazione civica e bioetica, come l'equità nella distribuzione dei farmaci, la trasparenza nella sperimentazione clinica e la sostenibilità dei sistemi sanitari.",
+          "subjects": [
+            "biology",
+            "civic-education"
+          ]
+        }
+      ]
+    }
+  ]
+}
