@@ -16,7 +16,8 @@
     "cities/oceano.json",
     "cities/vaticano.json",
     "cities/seul.json",
-    "cities/londra.json"
+    "cities/londra.json",
+    "cities/shangai.json"
   ],
   "routes": [],
   "subjects": "subjects.json"
