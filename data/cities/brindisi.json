@@ -1,0 +1,68 @@
+{
+  "id": "universita-calabria",
+  "name": "Università della Calabria",
+  "country": "Italia",
+  "coordinates": {
+    "latitude": 39.3661859,
+    "longitude": 16.2262348
+  },
+  "description": "L'Università della Calabria, situata ad Arcavacata di Rende, è un importante centro di ricerca e formazione scientifica. Attraverso il lavoro del professor Peppino Sapia promuove l'educazione civica scientifica, unendo la cultura scientifica alla formazione di cittadini consapevoli, critici e responsabili.",
+  "topics": [
+    "educazione civica scientifica",
+    "alfabetizzazione scientifica",
+    "didattica della fisica",
+    "cittadinanza attiva",
+    "ricerca scientifica",
+    "responsabilità sociale"
+  ],
+  "sections": [
+    {
+      "id": "educazione-civica-scientifica",
+      "title": "Educazione civica scientifica",
+      "description": "Il rapporto tra conoscenza scientifica, cittadinanza e società.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "La scienza come strumento di cittadinanza",
+          "content": "L'educazione civica scientifica unisce le conoscenze scientifiche alla formazione di cittadini consapevoli. Permette di comprendere i fenomeni naturali e tecnologici e di sviluppare capacità di ragionamento e spirito critico.",
+          "subjects": [
+            "physics",
+            "chemistry",
+            "biology",
+            "civic-education"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Il professor Peppino Sapia",
+          "content": "Il professor Peppino Sapia, dell'Università della Calabria, ha approfondito il rapporto tra educazione civica scientifica e didattica della fisica, promuovendo la diffusione della cultura tecnico-scientifica e l'alfabetizzazione scientifica.",
+          "subjects": [
+            "physics",
+            "civic-education"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "La scienza nella vita quotidiana",
+          "content": "Le conoscenze scientifiche permettono di affrontare problemi concreti come l'inquinamento, il cambiamento climatico, la tutela della salute e lo sviluppo tecnologico. Comprendere questi fenomeni aiuta a prendere decisioni responsabili e a partecipare attivamente alla società.",
+          "subjects": [
+            "biology",
+            "chemistry",
+            "physics",
+            "civic-education"
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Cittadini consapevoli e responsabili",
+          "content": "L'obiettivo dell'educazione civica scientifica è formare persone capaci di valutare le informazioni, riconoscere i problemi e utilizzare le conoscenze scientifiche per contribuire al bene comune e allo sviluppo sostenibile.",
+          "subjects": [
+            "civic-education",
+            "health-education",
+            "geography"
+          ]
+        }
+      ]
+    }
+  ]
+}
