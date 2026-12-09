@@ -12,7 +12,8 @@
     "cities/ginevra.json",
     "cities/newyork.json",
     "cities/fuochi.json",
-    "cities/minamata.json"
+    "cities/minamata.json",
+    "cities/oceano.json",
   ],
   "routes": [],
   "subjects": "subjects.json"
