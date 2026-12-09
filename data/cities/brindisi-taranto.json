@@ -1,0 +1,84 @@
+{
+  "id": "brindisi-taranto",
+  "name": "Brindisi e Taranto - Industria, plastica e ambiente",
+  "country": "Italia",
+  "coordinates": {
+    "latitude": 40.6327,
+    "longitude": 17.9418
+  },
+  "description": "Un percorso tra Brindisi e Taranto per riflettere sulle conseguenze dell'industrializzazione sulla salute dei lavoratori, sull'ambiente e sulla società. Il punto di partenza è il libro Plastica di Rosangela Chirico, che racconta la storia di Donato Chirico, operaio del petrolchimico di Brindisi.",
+  "topics": [
+    "Plastica",
+    "inquinamento industriale",
+    "petrolchimico",
+    "industria siderurgica",
+    "salute dei lavoratori",
+    "sicurezza sul lavoro",
+    "sostenibilità ambientale",
+    "responsabilità sociale"
+  ],
+  "sections": [
+    {
+      "id": "brindisi-plastica",
+      "title": "Brindisi: la storia raccontata in Plastica",
+      "description": "Il libro di Rosangela Chirico e la vicenda del petrolchimico di Brindisi.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Il libro di Rosangela Chirico",
+          "content": "Plastica - Storia di Donato Chirico operaio petrolchimico è un libro pubblicato nel 2015 da Kurumuny. L'autrice racconta la storia di suo padre Donato, operaio nello stabilimento petrolchimico di Brindisi, attraverso ricordi personali, documenti medici e testimonianze.",
+          "subjects": ["civic-education", "literature", "history"]
+        },
+        {
+          "type": "text",
+          "title": "La storia di Donato Chirico",
+          "content": "Donato Chirico lavorò nel petrolchimico di Brindisi per molti anni. La sua vicenda è legata all'esposizione a sostanze tossiche presenti nell'ambiente di lavoro e alla malattia che lo portò alla morte nel 1996. La figlia ricostruisce la sua storia per dare voce ai lavoratori e alle famiglie colpite.",
+          "subjects": ["biology", "chemistry", "civic-education"]
+        },
+        {
+          "type": "text",
+          "title": "La chimica della plastica",
+          "content": "La produzione del PVC, cioè il policloruro di vinile, è legata all'impiego del cloruro di vinile monomero (CVM). Il cloruro di vinile è una sostanza pericolosa per la salute, soprattutto in caso di esposizione professionale. La vicenda raccontata nel libro permette di approfondire il rapporto tra processi chimici, rischi industriali e tutela dei lavoratori.",
+          "subjects": ["chemistry", "biology", "health-education"]
+        },
+        {
+          "type": "text",
+          "title": "Industria e territorio",
+          "content": "Il petrolchimico ha rappresentato per Brindisi una possibilità di occupazione e sviluppo economico, ma ha anche aperto importanti questioni sulla sicurezza, sull'inquinamento e sulle conseguenze dell'attività industriale. Il progresso deve essere accompagnato da controlli, prevenzione e rispetto della salute.",
+          "subjects": ["geography", "history", "civic-education"]
+        }
+      ]
+    },
+    {
+      "id": "taranto-industria",
+      "title": "Taranto: industria, ambiente e salute",
+      "description": "Un approfondimento sul polo siderurgico e sulle conseguenze dell'industrializzazione.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Il polo siderurgico",
+          "content": "Taranto è conosciuta per la presenza di un grande polo siderurgico, sviluppatosi soprattutto nella seconda metà del Novecento. L'industria ha avuto un ruolo importante nell'economia e nell'occupazione, ma ha anche sollevato questioni ambientali e sanitarie.",
+          "subjects": ["history", "geography", "civic-education"]
+        },
+        {
+          "type": "text",
+          "title": "Inquinamento e conseguenze",
+          "content": "Le attività industriali pesanti possono produrre emissioni e sostanze inquinanti che interessano l'aria, il suolo e l'acqua. A Taranto il tema dell'impatto ambientale degli impianti industriali è diventato centrale nel dibattito pubblico, soprattutto per la tutela della salute della popolazione.",
+          "subjects": ["chemistry", "biology", "geography"]
+        },
+        {
+          "type": "text",
+          "title": "Il collegamento con Brindisi",
+          "content": "Brindisi e Taranto rappresentano due territori pugliesi nei quali lo sviluppo industriale ha posto interrogativi sul rapporto tra economia, salute e ambiente. Il libro di Rosangela Chirico racconta direttamente la vicenda di Brindisi, ma permette di ampliare la riflessione anche alla realtà industriale di Taranto.",
+          "subjects": ["civic-education", "geography", "history"]
+        },
+        {
+          "type": "text",
+          "title": "Un futuro sostenibile",
+          "content": "La sfida per questi territori è costruire un modello di sviluppo che non metta in opposizione lavoro e salute. Servono tecnologie meno inquinanti, controlli efficaci, prevenzione dei rischi e partecipazione dei cittadini alle decisioni che riguardano il territorio.",
+          "subjects": ["civic-education", "environmental-education", "technology"]
+        }
+      ]
+    }
+  ]
+}
