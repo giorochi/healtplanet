@@ -1,0 +1,90 @@
+
+{
+  "id": "stoccolma",
+  "name": "Stoccolma",
+  "country": "Svezia",
+  "coordinates": {
+    "latitude": 59.3293,
+    "longitude": 18.0686
+  },
+  "description": "A Stoccolma è nata una pratica che unisce attività fisica e tutela dell'ambiente: il plogging. Un esempio di come i comportamenti individuali possano contribuire alla salute delle persone e alla qualità degli spazi urbani.",
+  "topics": [
+    "plogging",
+    "educazione ambientale",
+    "attività fisica",
+    "inquinamento da rifiuti",
+    "salute pubblica"
+  ],
+  "sections": [
+    {
+      "id": "origine-plogging",
+      "title": "La nascita del plogging",
+      "description": "Una pratica nata in Svezia che ha trasformato una semplice attività sportiva in un gesto di responsabilità ambientale.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Che cos'è il plogging?",
+          "content": "Il termine plogging nasce dall'unione di due parole svedesi: plocka upp, che significa raccogliere, e jogging, cioè correre. Consiste nel raccogliere i rifiuti incontrati durante una corsa o una camminata. L'attività può essere svolta anche passeggiando, andando in bicicletta o praticando altre attività all'aperto. L'obiettivo è prendersi cura dell'ambiente mentre ci si mantiene in movimento.",
+          "subjects": ["scienze", "educazione-civica", "scienze-motorie"]
+        },
+        {
+          "type": "text",
+          "title": "Da Stoccolma al mondo",
+          "content": "Il movimento del plogging è stato promosso nel 2016 da Erik Ahlström, che dopo essersi trasferito a Stoccolma rimase colpito dalla quantità di rifiuti presenti negli spazi pubblici. Iniziò a raccoglierli durante i propri allenamenti e coinvolse progressivamente altre persone. L'iniziativa si diffuse in Svezia e successivamente in molti altri Paesi, diventando un esempio internazionale di partecipazione civica e sostenibilità.",
+          "subjects": ["storia", "geografia", "educazione-civica"]
+        }
+      ]
+    },
+    {
+      "id": "salute-e-movimento",
+      "title": "Muoversi per stare bene",
+      "description": "Il plogging mette in relazione la salute individuale con la cura degli spazi condivisi.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "I benefici dell'attività fisica",
+          "content": "Camminare e correre sono forme di attività fisica che contribuiscono al benessere dell'organismo. Durante il plogging, il movimento può essere alternato a brevi soste per raccogliere i rifiuti. Piegarsi, rialzarsi e riprendere il cammino introduce ulteriori movimenti rispetto alla semplice corsa. Il plogging non sostituisce un programma completo di attività fisica, ma rappresenta un modo accessibile per rendere il movimento utile anche alla comunità.",
+          "subjects": ["scienze", "scienze-motorie"]
+        },
+        {
+          "type": "text",
+          "title": "Salute pubblica e ambiente",
+          "content": "La presenza di rifiuti negli spazi urbani non è soltanto un problema estetico. I materiali abbandonati possono essere trasportati dalla pioggia nei tombini, nei corsi d'acqua e infine negli ecosistemi acquatici. La raccolta dei rifiuti contribuisce a mantenere più puliti parchi, strade e aree verdi e aiuta a sviluppare una maggiore attenzione verso l'ambiente in cui viviamo.",
+          "subjects": ["scienze", "educazione-civica"]
+        }
+      ]
+    },
+    {
+      "id": "stoccolma-e-comunita",
+      "title": "Una città più pulita: il ruolo della comunità",
+      "description": "L'esperienza di Stoccolma mostra come cittadini, associazioni e amministrazioni possano collaborare per contrastare l'abbandono dei rifiuti.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Le iniziative cittadine",
+          "content": "La città di Stoccolma promuove iniziative collettive di raccolta dei rifiuti, tra cui la partecipazione alla campagna nazionale Hela Sverige plockar skräp, dedicata alla pulizia degli spazi pubblici. Queste attività coinvolgono cittadini, scuole e associazioni. Il plogging si inserisce nella stessa prospettiva: trasformare la cura dell'ambiente in un'abitudine condivisa.",
+          "subjects": ["educazione-civica", "geografia"]
+        },
+        {
+          "type": "text",
+          "title": "Dalla responsabilità individuale all'azione collettiva",
+          "content": "Il plogging dimostra che la tutela ambientale non dipende esclusivamente dalle istituzioni. Anche i singoli cittadini possono contribuire attraverso gesti concreti. La partecipazione di gruppi e comunità può inoltre sensibilizzare altre persone, diffondere comportamenti responsabili e rafforzare il senso di appartenenza al territorio.",
+          "subjects": ["educazione-civica", "scienze"]
+        }
+      ]
+    },
+    {
+      "id": "riflessione",
+      "title": "Una nuova idea di cittadinanza",
+      "description": "Il plogging diventa un'occasione per riflettere sul rapporto tra benessere personale, ambiente e responsabilità collettiva.",
+      "blocks": [
+        {
+          "type": "text",
+          "title": "La domanda da cui partire",
+          "content": "È possibile migliorare la salute delle persone e quella dell'ambiente attraverso un unico comportamento quotidiano? Il plogging suggerisce una risposta concreta: anche un'attività semplice può produrre un beneficio condiviso, se diventa una pratica costante e partecipata.",
+          "subjects": ["educazione-civica", "scienze", "scienze-motorie"]
+        }
+      ]
+    }
+  ]
+}
