@@ -26,7 +26,8 @@
     "cities/copenaghen.json",
     "cities/pisa.json",
     "cities/silicon-valley.json",
-    "cities/basilea.json"
+    "cities/basilea.json",
+    "cities/stoccolma.json"
   ],
   "routes": [],
   "subjects": "subjects.json"
