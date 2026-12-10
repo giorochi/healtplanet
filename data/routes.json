@@ -103,7 +103,12 @@
           "cityId": "silicon-valley",
           "focus": "Cronobiologia, effetti della luce blu sulla produzione di melatonina e sui ritmi circadiani (Università di Basilea), etica dell'innovazione digitale e promozione di una corretta igiene digitale.",
           "question": "Come possiamo convivere con smartphone e tecnologie avanzate senza compromettere il nostro sonno e la nostra attenzione?"
-        }
+        },
+        {
+          "cityId": "stoccolma",
+          "focus": "Diffusione del plogging, pratica nata in Svezia che combina attività fisica e raccolta dei rifiuti, promuovendo la sostenibilità ambientale, il benessere individuale e la partecipazione civica.",
+          "question": "In che modo una semplice attività fisica può contribuire contemporaneamente alla salute delle persone e alla tutela dell'ambiente?"
+        },
       ]
     }
   ]
